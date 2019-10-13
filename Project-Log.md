@@ -1,8 +1,7 @@
 
-=====================================================
 10/12
 **Event Summary**
-* Defined the 3 main projects:
+* Defined the three main projects:
 
     1. Alarm Clock using ATmega32 Microcontroller
 
@@ -20,7 +19,7 @@
 
 * Discussed high level structure for hardware and sof
 - Review Requirements
-=======================================================
+
 	[] One sensor
 		- Caoacitive sensor
 		- Gyrcoscope
@@ -36,7 +35,7 @@
 		- 4 PCBs
 
 	[] Documentation
-		- GitHub ; Wiki
+		- GitHub; Wiki
 
 	[] Project Concept
 		- Pleasing light source
@@ -47,7 +46,6 @@
 	[] Software 
 		- Suggestion - LEDs will work as a Moore FSM
 
-=======================================================
 **TO DO**:
 
 1. Artem - Gyroscope and Touchsensor and LEDs SK682 - Thursday some infromation
@@ -57,11 +55,10 @@
 5. Homework - By Monday night
 6. Slack on phone - Today 
 7. Start prototyping with breadboard - By next Weekend 
-======================================================
+
 **Challenges**: 
 - Power 
 - What LEDs to use
 
 
-=======================================================
 **Notes**:
