@@ -1,6 +1,8 @@
 
 10/12
+
 **Event Summary**
+
 * Defined the three main projects:
 
     1. Alarm Clock using ATmega32 Microcontroller
@@ -9,48 +11,48 @@
 
     3. LED light cube using capacitive touch and potentially gyroscope
 
- The canditate for the Practicum project is #3
+ The candidate for the Practicum project is #3
 
 * Wiki is going to be in GitHub
 
 * Use the GitHub Project to organize our project
 
-* Reviewed the praciticum project specs
+* Reviewed the practicum project specs
 
-* Discussed high level structure for hardware and sof
+* Discussed high-level structure for hardware and software
 - Review Requirements
 
-	[] One sensor
+	- One sensor
 		- Caoacitive sensor
 		- Gyrcoscope
 	
-	[] Actuators
+	- Actuators
 		- LED
 
-	[] Procedussing 
+	- Processing 
 		- ATMega32U4 
 
-	[] Two or more layer PCB
+	- Two or more layer PCB
 		- Two layer
 		- 4 PCBs
 
-	[] Documentation
+	- Documentation
 		- GitHub; Wiki
 
-	[] Project Concept
+	- Project Concept
 		- Pleasing light source
 		- Good Christmas present
 		- Touch to turn on, different sequence of touch creates different sequence
 		- Add a gyroscope
 
-	[] Software 
+ Software 
 		- Suggestion - LEDs will work as a Moore FSM
 
 **TO DO**:
 
-1. Artem - Gyroscope and Touchsensor and LEDs SK682 - Thursday some infromation
-2. Lance - Batteries and power - Thurday 
-3. Ignacio - In depth view of the project, LEDs - Thurday 
+1. Artem - Gyroscope and Touchsensor and LEDs SK682 - Thursday some information
+2. Lance - Batteries and power - Thursday 
+3. Ignacio - In-depth view of the project, LEDs - Thursday 
 4. Niko - Wiki, Review datasheet for Microcontroller, cut some acrylic EPL - Thursday 
 5. Homework - By Monday night
 6. Slack on phone - Today 
