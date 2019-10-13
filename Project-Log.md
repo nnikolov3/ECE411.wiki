@@ -23,7 +23,7 @@
 - Review Requirements
 
 	- One sensor
-		- Caoacitive sensor
+		- Capacitive sensor
 		- Gyrcoscope
 	
 	- Actuators
