@@ -28,6 +28,7 @@ Gyro Video Guide: https://www.youtube.com/watch?v=wTfSfhjhAU0
 Battery Charger Datasheet: https://dlnmh9ip6v2uc.cloudfront.net/datasheets/Prototyping/TP4056.pdf
 
 ## Important Arduino Libraries:
-I2C - Wire.h
+I2C - Wire.h, I2CDevlib.h (does more work for you)
 
 LEDs - FastLED.h
+
