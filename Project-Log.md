@@ -17,7 +17,10 @@
 
 7. Install any software we might need
 
-8. Need to get more batteries
+8. Need to get more batteries 3.7 Lithium-Ion probably - Artem & Lance
+
+9. What money has been spent? Everyone should put down what has been purchased and share the cost and document the cost.
+
 
 **Done**
 
