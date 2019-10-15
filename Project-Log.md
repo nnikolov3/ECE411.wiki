@@ -1,7 +1,43 @@
+10/15
+
+**Todo**
+1. Block Diagram for Project
+
+2. Write High Level Algorithm and Digram for the LEDS and gyrocsope
+
+3. Start prototyping and blink an LED ON/OFF
+
+4. Start thinking about the electrical part and schematic. PCBs? 
+
+5. Update Wiki - Homework - Diagram
+  [] Create a google docs
+
+6. Update Project Tasks for next week
+
+7. Install any software we might need
+
+**Done**
+
+1. In depth review - Ignacio
+
+2. Gyroscope - Bought a Gyro (https://www.amazon.com/gp/product/B008BOPN40/ref=ppx_yo_dt_b_asin_title_o00_s02?ie=UTF8&psc=1) - Artem
+
+3. LEDs - WS2812b (https://www.amazon.com/gp/product/B01CDTED80/ref=ppx_od_dt_b_asin_title_s00?ie=UTF8&psc=1) - Artem
+
+4. Power and battery - 2100 mAh, 3.7v, Samsung Batteries + battery charger
+(https://www.amazon.com/gp/product/B01DRT4PWY/ref=ppx_yo_dt_b_asin_title_o00_s01?ie=UTF8&psc=1) - Artem
+
+**Notes**
+
+* Use Arduino for prototyping the project
+
+* Team agrees on project - Light Cube
+
+* [-] Touch sensor - I didn't buy a touch sensor - Artem
 
 10/12
 
-**Event Summary**
+**Meeting Summary**
 
 * Defined the three main projects:
 
