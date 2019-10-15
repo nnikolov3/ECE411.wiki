@@ -29,4 +29,5 @@ Battery Charger Datasheet: https://dlnmh9ip6v2uc.cloudfront.net/datasheets/Proto
 
 ## Important Arduino Libraries:
 I2C - Wire.h
+
 LEDs - FastLED.h
