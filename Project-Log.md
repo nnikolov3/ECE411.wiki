@@ -21,10 +21,12 @@
 
 9. What money has been spent? Everyone should put down what has been purchased and share the cost and document the cost.
 
+10. Decide the LED sequence - to determine the power consumption
+
 
 **Done**
 
-1. In depth review - Ignacio
+1. In-depth review - Ignacio
 
 2. Gyroscope - Bought a Gyro (https://www.amazon.com/gp/product/B008BOPN40/ref=ppx_yo_dt_b_asin_title_o00_s02?ie=UTF8&psc=1) - Artem
 
