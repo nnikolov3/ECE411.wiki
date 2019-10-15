@@ -13,6 +13,8 @@ Gyro + 3 Axis Accel: https://www.amazon.com/gp/product/B008BOPN40/ref=ppx_yo_dt_
 
 Battery (did not purchase): https://www.amazon.com/Samsung-Original-Replacement-Technology-Carriers/dp/B00DD6LCQY/ref=sr_1_1?keywords=samsung+anker+s3+battery&qid=1571156261&sr=8-1
 
+Considering: https://www.digikey.com/product-detail/en/MTCH101T-I%2fOT/MTCH101T-I%2fOTCT-ND/5169591/?itemSeq=306520548
+
 ## Data Sheets/Instructions:
 
 Microprocessor: http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf
