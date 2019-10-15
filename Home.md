@@ -14,3 +14,19 @@ Addressable LEDs: https://www.amazon.com/gp/product/B01CDTED80/ref=ppx_yo_dt_b_a
 Gyro + 3 Axis Accel: https://www.amazon.com/gp/product/B008BOPN40/ref=ppx_yo_dt_b_asin_title_o00_s02?ie=UTF8&psc=1
 
 Battery (did not purchase): https://www.amazon.com/Samsung-Original-Replacement-Technology-Carriers/dp/B00DD6LCQY/ref=sr_1_1?keywords=samsung+anker+s3+battery&qid=1571156261&sr=8-1
+
+## Data Sheets/Instructions:
+
+Microprocessor: http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf
+
+WS2812b LEDs: https://cdn-shop.adafruit.com/datasheets/WS2812.pdf
+
+Gyro Scope Datasheet:http://www.invensense.com/wp-content/uploads/2015/02/MPU-6000-Datasheet1.pdf
+
+Gyro Video Guide: https://www.youtube.com/watch?v=wTfSfhjhAU0
+
+Battery Charger Datasheet: https://dlnmh9ip6v2uc.cloudfront.net/datasheets/Prototyping/TP4056.pdf
+
+## Important Arduino Libraries:
+I2C - Wire.h
+LEDs - FastLED.h
