@@ -1,4 +1,4 @@
-10/15
+## 10/15
 
 **Todo**
 1. Block Diagram for Project
@@ -35,7 +35,7 @@
 
 * [-] Touch sensor - I didn't buy a touch sensor - Artem
 
-10/12
+## 10/12
 
 **Meeting Summary**
 
