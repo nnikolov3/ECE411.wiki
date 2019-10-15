@@ -3,7 +3,7 @@
 **To do**
 1. Block Diagram for Project
 
-2. Write High Level Algorithm and Digram for the LEDS and gyrocsope
+2. Write High Level Algorithm and Diagram for the LEDS and gyroscope
 
 3. Start prototyping and blink an LED ON/OFF
 
@@ -35,6 +35,8 @@
 * Team agrees on project - Light Cube
 
 * [-] Touch sensor - I didn't buy a touch sensor - Artem
+
+* Changed planned MP from ATMega32U to ATmega 328p - Should be much easier to implement since we already have an Arduino board for prototyping.
 
 ## 10/12
 
@@ -87,7 +89,7 @@
 
 **TO DO**:
 
-1. Artem - Gyroscope and Touchsensor and LEDs SK682 - Thursday some information
+1. Artem - Gyroscope and Touchsensor and LEDs WS2812 - Thursday some information
 2. Lance - Batteries and power - Thursday 
 3. Ignacio - In-depth view of the project, LEDs - Thursday 
 4. Niko - Wiki, Review datasheet for Microcontroller, cut some acrylic EPL - Thursday 
