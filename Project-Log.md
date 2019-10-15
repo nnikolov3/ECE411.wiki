@@ -10,7 +10,8 @@
 4. Start thinking about the electrical part and schematic. PCBs? 
 
 5. Update Wiki - Homework - Diagram
-  [] Create a google docs
+
+  - Create a google docs
 
 6. Update Project Tasks for next week
 
