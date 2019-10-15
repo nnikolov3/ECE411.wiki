@@ -17,6 +17,8 @@
 
 7. Install any software we might need
 
+8. Need to get more batteries
+
 **Done**
 
 1. In depth review - Ignacio
