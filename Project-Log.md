@@ -1,6 +1,6 @@
 ## 10/15
 
-**Todo**
+**To do**
 1. Block Diagram for Project
 
 2. Write High Level Algorithm and Digram for the LEDS and gyrocsope
