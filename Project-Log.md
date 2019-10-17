@@ -1,8 +1,9 @@
 ## 10/17
 
-Need to create the Product Design Specification by next Thursday
 
-Introduction to EAGLE - Saturday 9:00 am - 12:00
+* Need to create the Product Design Specification by next Thursday
+
+* Introduction to EAGLE - Saturday 9:00 am - 12:00
 
 
 ## 10/16
