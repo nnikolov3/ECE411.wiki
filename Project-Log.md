@@ -3,7 +3,7 @@
 
 Running 60 LED + Arduino off the one 3.7v battery
 
-![](https://files.slack.com/files-pri/TP55LL5JL-FPFN0NQ77/img_20191016_092339.jpg)
+![Testing battery](https://app.slack.com/client/TP55LL5JL/CNSBXM2D8/details/)
 
 ## 10/15
 
