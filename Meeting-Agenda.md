@@ -1,5 +1,7 @@
 ## 10/17 - Project Week 3
--------
+-----
+[] Block Diagram
+
 [] Homework - is it done?
 
 [] Have a clear plan of deliverables
