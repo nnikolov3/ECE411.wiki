@@ -1,7 +1,7 @@
 
 ## 10/16
 
-Running 60 LED + Arduino off the one 3.7v battery
+Artem Running 60 LED + Arduino off the one 3.7v battery
 
 ![](https://github.com/nnikolov3/ECE411/blob/master/img_20191016_092339-2.jpg)
 
