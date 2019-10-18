@@ -1,5 +1,6 @@
 ## 10/17
 
+* Ignacio completed the homework 2 and it waits to be reviewed from the team
 
 * Need to create the Product Design Specification by next Thursday
 
