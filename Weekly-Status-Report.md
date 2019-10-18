@@ -1,5 +1,5 @@
 --------------------------------
-## Work Week 43 - Project Week 3:
+## Project Week 3:
 ---------------------------------
 
 
@@ -8,7 +8,7 @@
 
 
 --------------------------------
-## Work Week 42 - Project Week 2:
+## Project Week 2:
 --------------------------------
 ### Ignacio Mejia-Rodriguez:
 ------------------------
@@ -54,13 +54,21 @@
 
 **Last Week**:
 
-
+- Reviewed Datasheet for Microcontroller
+- Updated Wiki
+- Set tasks 
+- Organized meeting agenda
 
 **Next Week**:
 
-
+- Update Product Design Specification
+- Update Project Proposal
+- Update Budget in Wiki
+- Write a high-level algorithm 
+- Meeting agenda 
+- Update tasks and project schedule
 
 **Issues** :
 
-
+- None
 
