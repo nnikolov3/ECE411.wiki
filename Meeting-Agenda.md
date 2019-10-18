@@ -1,8 +1,11 @@
 ## 10/17 - Project Week 3
 -----
+
+[] Week 4 Deliverables
+
 [] Block Diagram
 
-[] Homework - is it done?
+[] Homework 2 & 3 - is it done?
 
 [] Have a clear plan of deliverables
 
@@ -12,10 +15,16 @@
 
 [] Start Prototyping - turn a simple LED  ON/OFF
 
-[] Have updated Wiki
+[] Is Wiki Updated
 
 [] TA informed with GitHub link
 
 [] The team discuss frequently ideas
 
-[] Team has spend time to define next weeks Objectives
+[] Team has spent time to define next weeks Objectives
+
+[] **Weekly Status Project Report**
+
+[] **Product Design Specification**
+
+[] **Project Proposal**
