@@ -8,8 +8,9 @@ The first project is an acrylic cube containing addressable LEDs. The device tur
 
 The LED Cube incorporates one sensor at the stage of the initial development. Further, it uses a gyroscope sensor to modulate the mode of operation for the LEDs. Gyroscope sensors are devices that can detect angular velocity. A sensor of this type can detect rotational motion and changes in orientation. The specific gyroscope sensor is listed below: MPU-6050 https://www.digikey.com/product-detail/en/tdk-invensense/MPU-6050/1428-1007-1-ND/4038010
 
-### The controller: The LED Cube is using the ATmega328p microcontroller.
+### The controller: 
 
+The LED Cube is using the ATmega328p microcontroller.
 The high-performance Microchip 8-bit AVR RISC-based microcontroller combines 32KB ISP flash memory with read-while-write capabilities. Besides, it has1KB EEPROM, 2KB SRAM, 23 general-purpose I/O lines, 32 general purpose working registers, three flexible timer/counters with compare modes, internal and external interrupts,serial programmable USART, a byte-oriented 2-wire serial interface, SPI serial port, 6-channel 10-bit A/D converter (8-channels in TQFP and QFN/MLF packages), programmable watchdog timer with internal oscillator, and five software selectable power saving modes. The device operates between 1.8-5.5 volts. (Source: https://www.microchip.com/wwwproducts/en/ATmega328) What is more, the ATmega328p processor is in the Arduino board; therefore, prototyping and programming are faster and more accessible at the initial stage of the project.
 
 ### The actuator:
