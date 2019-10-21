@@ -5,13 +5,13 @@
 
 - Discussed Homework 2 and 3
 
-- Discuessed Design specs
+- Discussed Design specs
 
 - Artem tested gyroscope sensor and lights
 
 - Established a project timeline
 
-- Lance and Ignacio are responsible for the prelimenary schematic
+- Lance and Ignacio are responsible for the preliminary schematic
 
 - Nikolay and Artem are responsible for LED and gyro controller 
 
@@ -19,9 +19,11 @@ Notes:
 
 - Need to decide if we need the capacitive sensor
 
-- Need to decide if we will keeo the battery supply
+- Need to decide if we will keep the battery supply
 
 - Put reminders on Google Calendar
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures/IMG_20191020_131809.jpg)
 
 ![](https://github.com/nnikolov3/ECE411/blob/master/Pictures/IMG_20191020_131809.jpg)
 
