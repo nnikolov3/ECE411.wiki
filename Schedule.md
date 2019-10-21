@@ -1,5 +1,5 @@
 # Schedule
-
+------------
 - **Week 2**: Pick Project and define the scope
 
 - **Week 3**: PDS discussion and prototyping
