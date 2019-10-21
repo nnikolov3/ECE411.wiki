@@ -2,7 +2,7 @@
 //Acts as lamp, supply pin from usb charger is on
 //Acc movement is disabled here
 1. Default state is off
-2. High spike on acc, turn on light. (on input on cap touch sensor) (White)
+2. High spike on acc, turn on light. (or input on cap touch sensor) (White)
 3. High spike on acc, switch color (RED)
 4. High spike on acc, switch color (GREEN)
 5. High spike on acc, switch color (BLUE)
