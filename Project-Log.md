@@ -1,3 +1,29 @@
+## 10/20
+* Weekly meeting 
+
+- Defined Week 4 deliverables
+
+- Discussed Homework 2 and 3
+
+- Discuessed Design specs
+
+- Artem tested gyroscope sensor and lights
+
+- Established a project timeline
+
+- Lance and Ignacio are responsible for the prelimenary schematic
+
+- Nikolay and Artem are responsible for LED and gyro controller 
+
+Notes:
+
+- Need to decide if we need the capacitive sensor
+
+- Need to decide if we will keeo the battery supply
+
+- Put reminders on Google Calendar
+
+
 ## 10/17
 
 * Ignacio completed the homework 2 and it waits to be reviewed from the team
