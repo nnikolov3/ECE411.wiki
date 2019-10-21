@@ -1,3 +1,9 @@
+##Setup
+1. Setup LED brightness
+2. Setup powermodes
+3. Setup Gyro sensitivity
+
+
 ## Mode 0 (Cube on Stage) 
 //Acts as lamp, supply pin from usb charger is on
 //Acc movement is disabled here
