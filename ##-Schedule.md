@@ -1,4 +1,3 @@
-# Schedule
 ------------
 - **Week 2**: Pick Project and define the scope
 
