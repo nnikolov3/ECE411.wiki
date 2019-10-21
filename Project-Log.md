@@ -23,7 +23,6 @@ Notes:
 
 - Put reminders on Google Calendar
 
-![](https://github.com/nnikolov3/ECE411/blob/master/Pictures/IMG_20191020_131809.jpg)
 
 ![](https://github.com/nnikolov3/ECE411/blob/master/Pictures/IMG_20191020_131809.jpg)
 
