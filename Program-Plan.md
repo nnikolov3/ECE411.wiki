@@ -1,4 +1,4 @@
-##Setup
+## Setup
 1. Setup LED brightness
 2. Setup powermodes
 3. Setup Gyro sensitivity
