@@ -1,6 +1,9 @@
 ## 10/21
 
-Lance created a draft for the Cube:
+- Artem tested the life of the battery by leaving the LEDs operating for more than four hours.
+He proved that the battery can supply enough power to keep the device operating for long hours.
+
+- Lance created a draft for the Cube:
 
 ![](https://github.com/nnikolov3/ECE411/blob/master/Pictures/20191021_190228.jpg)
 
