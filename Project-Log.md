@@ -4,6 +4,7 @@ Lance created a draft for the Cube:
 
 ![](https://github.com/nnikolov3/ECE411/blob/master/Pictures/20191021_190228.jpg)
 
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures/20191021_190235.jpg)
 
 ## 10/20
 * Weekly meeting 
