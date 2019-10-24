@@ -1,3 +1,7 @@
+## 10/24
+
+- Update to mechanical design to remove charge stand feature and convert to charge port on cube
+
 ## 10/23
 
 - The main focus for the past few days is writing the PDS
