@@ -66,6 +66,10 @@ New batteries ordered.  ETA Oct 31st
 
 [] Midterms next week
 
+[] Define next weeks goals
+
+[] Take pictures and update wiki
+
 ## 10/17 - Week 3
 -----
 
