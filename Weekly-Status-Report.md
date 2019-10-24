@@ -33,15 +33,17 @@
 ### Artem Kulakevich:
 
 **Last Week**:
-
-
+- Finished LED demo with arduino, FastLED and MPU6050.
+- Bought all parts necessary for a demo of the project on breadboard.
+- Finished Homework 3.
 
 **Next Week**:
-
+- Setup breadboard demo, complete more of the code.
+- Work on necessary homework.
 
 
 **Issues** :
-
+- Have to figure out how the leds light up in 3d space, will be easier by putting them down on a board.
 
 ---------------------
 ### Nikolay Nikolov:
@@ -96,11 +98,12 @@
 ### Artem Kulakevich:
 
 **Last Week**:
-
+Picked out necessary LEDs and ordered the LEDs.
+Also ordered necessary charge board.
 
 
 **Next Week**:
-
+Start hooking up everything together.
 
 
 **Issues** :
