@@ -20,12 +20,14 @@
 **Last Week**:
 - Work on preliminary schematic
 - Work on PDS document
+- Ordered new batteries, ETA OCT 31st
 
 **Next Week**:
 
 
 
 **Issues** :
+- Charge board circuit unclear.  Prototype circuit utilizes out+ and out- to supply the voltage regulator. Current project proposal, using charging stand, does not allow use of these terminations.
 
 ---------------------------
 ### Artem Kulakevich:
@@ -78,8 +80,9 @@
 
 - Purchased (3) 18650 Li-ion Batteries
 - Purchased (4) MT3608 voltage regulators
+- Purchase (4) battery holders
 - Review Wiki 
-- Review HW
+- Update HW
 
 **Next Week**:
 
