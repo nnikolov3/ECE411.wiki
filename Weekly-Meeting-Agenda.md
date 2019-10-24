@@ -1,0 +1,92 @@
+## 10/20 - Week 4
+------
+[] Discuss Homework 3 - Mark 
+
+> ECE 411
+Fall 2019 Homework 3 Decision Making (Team Assignment)
+I’m contemplating a new vehicle to complement my bike now that my 1991 VW camper isn’t doing so well. I’m only willing to consider electric (not hybrid) vehicles. Using the AHP methodology, recommend the one for me. Consider at least three alternatives and four criteria (at least two of which must be quantitative).
+Show your work in the form of tables.
+State any assumptions and describe your choices for alternatives, criteria, and ratings. Discuss your weightings and conclusion.
+Do not post this to your project wiki, but instead upload it to D2L. Upload a single PDF file containing all of your work.
+**Due 10/31 - 10 am**
+
+[] Discuss Homework 4 - Andrew
+
+> Practicum Homework #4: Breadboard Prototype and Preliminary Schematic
+
+*Due Thursday 10/31 by class*
+
+Part 1: Breadboard Prototype
+By now, you should have a breadboard prototype. This means some kind of off-the-shelf collection of wires and jumpers and breadboards and it probably looks like a mess. Celebrate your engineering mess by taking a picture of this and posting it to your collab site. Bonus points: write up a short, current status report of your project with the picture in the status report. More bonus points: video of something vaguely working, like lights blinking.
+Send the URL of the picture on your collab site to Eric Ruhl <​eruhl@pdx.edu​>. Part 2: Preliminary Schematic
+Make sure your schematic is checked in. It should have all of your major components in it, including power supply, sensor, controller, and actuator. It should have some text and notes, and maybe some todos on it and question marks and what not; remember, it has to be preliminary, it doesn't have to be final. Make sure this is checked in to your collab site.
+Send the URL of your schematic file on your collab site to Eric Ruhl <​eruhl@pdx.edu​>. If your schematic is not​ in EAGLE, then you must post a PDF of your preliminary schematic.
+Do you have questions or comments on this homework assignment? P​ lease comment on them​!!
+
+[] Did we meet week 4 objectives?
+
+*What was agreed*:
+- Week 4: preliminary schematic, higher-level algorithm and code, figure out how to talk to LED and do parallel things from Arduino
+
+*What is for next week*:
+- Week 5: Review preliminary drawing, design mechanical parts, figure out how to talk to LED and do parallel things from Arduino, order more microcontrollers
+
+**Week 4**:
+
+**Overall Objectives**
+
+ Board PCB
+
+[] Create a preliminary schematic for the PCB - Ignacio, Lance
+
+[x] Get one more Arduino and sensor and work on code - Niko
+
+[] Questions about boards to Andrew :
+
+  Google Hangouts for about half an hour:
+	- PCB Layout 
+
+[-] Send a schematic to Ignacio - Lance 
+Hand drawn schematic done.  Convert to schematic capture program once all changes are finalized.
+
+[] Arduino higher-level algorithm 
+
+[x] Block Diagram
+
+High level block diagram complete.  Minor changes need to be made.
+
+[-] Lance batteries research
+New batteries ordered.  ETA Oct 31st
+
+[] Midterms next week
+
+## 10/17 - Week 3
+-----
+
+[x] Week 4 Deliverables
+
+[x] Block Diagram
+
+[x] Homework 2 & 3 - is it done?
+
+[x] Have a clear plan of deliverables
+
+[x] Have a clear idea of parts
+
+-Write down what parts we are using and why
+
+[x] Start Prototyping - turn a simple LED  ON/OFF
+
+[x] Is Wiki Updated
+
+[x] TA informed with GitHub link
+
+[x] The team discuss frequently ideas
+
+[x] Team has spent time to define next weeks Objectives
+
+[x] **Weekly Status Project Report**
+
+[x] **Product Design Specification**
+
+[x] **Project Proposal**
