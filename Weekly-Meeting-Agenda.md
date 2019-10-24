@@ -1,7 +1,9 @@
 ## 10/20 - Week 4
 ------
 []AHP
+
 []Pareto Charts
+
 []Decision Matrix
 
 [] Discuss Homework 3 - Mark 
