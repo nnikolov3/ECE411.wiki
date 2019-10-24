@@ -18,7 +18,7 @@
 ### Lance Kailiuli:
 
 **Last Week**:
-- Work on preliminary schematic
+- Work on the preliminary schematic
 - Work on PDS document
 - Ordered new batteries, ETA OCT 31st
 
@@ -27,34 +27,40 @@
 
 
 **Issues** :
-- Charge board circuit unclear.  Prototype circuit utilizes out+ and out- to supply the voltage regulator. Current project proposal, using charging stand, does not allow use of these terminations.
+- Charge board circuit unclear.  Prototype circuit utilizes out+ and out- to supply the voltage regulator. The current project proposal, using a charging stand, does not allow the use of these terminations.
 
 ---------------------------
 ### Artem Kulakevich:
 
 **Last Week**:
-- Finished LED demo with arduino, FastLED and MPU6050.
+- Finished LED demo with Arduino, FastLED, and MPU6050.
 - Bought all parts necessary for a demo of the project on breadboard.
 - Finished Homework 3.
 
 **Next Week**:
 - Setup breadboard demo, complete more of the code.
-- Work on necessary homework.
+- Work on the necessary homework.
 
 
 **Issues** :
-- Have to figure out how the leds light up in 3d space, will be easier by putting them down on a board.
+- Have to figure out how the LEDs light up in 3d space, will be more accessible by putting them down on aboard.
 
 ---------------------
 ### Nikolay Nikolov:
 
+Notes:
+Not done much work on the LED, the PDS took more time than I thought
+
+
 **Last Week**:
-
-
+- LED and Gyroscope demo
+- HW3 PDS
+- The team drafted the block diagram, and I used the lucidchart.com to create the final diagram
+- Uploaded homework
+- Updated wiki
+- Reviewed PDS
 
 **Next Week**:
-
-
 
 **Issues** :
 
@@ -92,14 +98,14 @@
 - Work on PDS document
 
 **Issues** :
-- 18650 Li-ion Batteries are to expensive, find alternate.
+- 18650 Li-ion Batteries are to expensive, find an alternate.
 
 ---------------------------
 ### Artem Kulakevich:
 
 **Last Week**:
 Picked out necessary LEDs and ordered the LEDs.
-Also ordered necessary charge board.
+I also ordered the necessary charge board.
 
 
 **Next Week**:
