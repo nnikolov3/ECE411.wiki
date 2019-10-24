@@ -11,7 +11,9 @@ The LED Cube incorporates one sensor at the stage of the initial development. Fu
 ### The controller: 
 
 The LED Cube is using the ATmega328p microcontroller.
-The high-performance Microchip 8-bit AVR RISC-based microcontroller combines 32KB ISP flash memory with read-while-write capabilities. Besides, it has1KB EEPROM, 2KB SRAM, 23 general-purpose I/O lines, 32 general purpose working registers, three flexible timer/counters with compare modes, internal and external interrupts,serial programmable USART, a byte-oriented 2-wire serial interface, SPI serial port, 6-channel 10-bit A/D converter (8-channels in TQFP and QFN/MLF packages), programmable watchdog timer with internal oscillator, and five software selectable power saving modes. The device operates between 1.8-5.5 volts. (Source: https://www.microchip.com/wwwproducts/en/ATmega328) What is more, the ATmega328p processor is in the Arduino board; therefore, prototyping and programming are faster and more accessible at the initial stage of the project.
+The high-performance Microchip 8-bit AVR RISC-based microcontroller combines 32KB ISP flash memory with read-while-write capabilities. 
+
+Besides, it has1KB EEPROM, 2KB SRAM, 23 general-purpose I/O lines, 32 general purpose working registers, three flexible timer/counters with compare modes, internal and external interrupts,serial programmable USART, a byte-oriented 2-wire serial interface, SPI serial port, 6-channel 10-bit A/D converter (8-channels in TQFP and QFN/MLF packages), programmable watchdog timer with internal oscillator, and five software selectable power saving modes. The device operates between 1.8-5.5 volts. (Source: https://www.microchip.com/wwwproducts/en/ATmega328) What is more, the ATmega328p processor is in the Arduino board; therefore, prototyping and programming are faster and more accessible at the initial stage of the project.
 
 ### The actuator:
 
