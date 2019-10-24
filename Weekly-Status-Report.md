@@ -1,11 +1,60 @@
 --------------------------------
 ## Project Week 3:
 ---------------------------------
+--------------------------------
+### Ignacio Mejia-Rodriguez:
+------------------------
+**Last Week**:
 
 
 
+**Next Week**:
 
 
+
+**Issues** :
+
+---------------------
+### Lance Kailiuli:
+
+**Last Week**:
+
+
+
+**Next Week**:
+
+
+
+**Issues** :
+
+---------------------------
+### Artem Kulakevich:
+
+**Last Week**:
+
+
+
+**Next Week**:
+
+
+
+**Issues** :
+
+
+---------------------
+### Nikolay Nikolov:
+
+**Last Week**:
+
+
+
+**Next Week**:
+
+
+
+**Issues** :
+
+- None
 
 --------------------------------
 ## Project Week 2:
