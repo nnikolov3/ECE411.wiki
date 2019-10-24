@@ -2,7 +2,7 @@
 
 ### Description :
 
-The first project is an acrylic cube containing addressable LEDs. The device turns on in response to a vertical and hotizontal motion that increases the velocity above a threshold. It shuts down when static - (no motion detected) for 5 seconds. The appearance of the LED changes in response to the velocity and angle the user moves the cube. The central concept is building an entertainment device for consumers of all ages to use.
+The project is an acrylic cube containing addressable LEDs at the bottom. The LED change their brightness and color in response to the motion of the Cube on the x y z plane. When left static (no movement), it serves as a source of ambient light (night light, desk light etc). Removing the device from the charging station, it turns ON and tilting the device at an angle of more than 45 degrees while static it turns OFF. Therefore, it can either serve as an entertainment device or an ambient light source. The Cube is suitable for all ages, and it is an excellent choice for the entire family.
 
 ### The sensor :
 
@@ -16,4 +16,17 @@ The high-performance Microchip 8-bit AVR RISC-based microcontroller combines 32K
 ### The actuator:
 
 The actuators in the project are addressable LEDs. The LEDs are individually programmable and change color based on different sets of inputs. The selected LEDs are: WS2812B1M60LB30 https://www.amazon.com/gp/product/B01CDTED80/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1
+
+
+### Electrical
+
+
+The Cube is using the  MPU6050 sensor on a daughterboard. The sensor operates at 3.3V or less. Further, we use a voltage regulator to lower the 3.7V battery output to 3.3V for the sensor. The LED and microcontroller require 5.0V. The project uses a daughterboard step boost converter to increase the voltage to these two outputs. 
+
+A Lithium-Ion battery powers the system; however, the battery requires a charge board for safety.  A daughterboard with a micro USB charger connects the battery with the voltage source.
+
+The LEDs are SMD soldered down in a ring around the microprocessor and gyroscope. Additionally, the voltage regulators and the other passive components are SMD soldered too.
+
+The programming of the microcontroller is done using the Arduino IDE, open-source libraries for I2C and LED, and in house developed code.
+
 
