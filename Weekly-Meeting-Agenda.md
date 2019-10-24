@@ -2,6 +2,8 @@
 ------
 []AHP
 
+[] **Preliminary Schematic is due next week**
+
 []Pareto Charts
 
 []Decision Matrix
