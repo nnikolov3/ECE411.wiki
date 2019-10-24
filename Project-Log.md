@@ -1,3 +1,33 @@
+## 10/23
+
+- The main focus for the past few days is writing the PDS
+
+- Defined what DC to DC booster to use
+
+- Defined what voltage regulator to use
+
+- Reviewed and created the block diagram
+
+- Submitted homework
+
+- Using extensively Slack to coordinate and organize
+
+- Artem made an order from Digikey
+
+- Ignacio has been actively reviewing the block diagram and working on schematic
+
+- Lance was working on the block diagram
+
+- Niko was trolling 
+
+**To DO**:
+
+- Update meeting agenda
+
+- Update tasks
+
+- Update budget
+
 ## 10/21
 
 - Artem tested the life of the battery by leaving the LEDs operating for more than four hours.
