@@ -18,8 +18,8 @@
 ### Lance Kailiuli:
 
 **Last Week**:
-
-
+- Work on preliminary schematic
+- Work on PDS document
 
 **Next Week**:
 
@@ -76,13 +76,18 @@
 
 **Last Week**:
 
-
+- Purchased (3) 18650 Li-ion Batteries
+- Purchased (4) MT3608 voltage regulators
+- Review Wiki 
+- Review HW
 
 **Next Week**:
 
-
+- Work on preliminary schematic
+- Work on PDS document
 
 **Issues** :
+- 18650 Li-ion Batteries are to expensive, find alternate.
 
 ---------------------------
 ### Artem Kulakevich:
