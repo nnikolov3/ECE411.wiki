@@ -98,7 +98,7 @@ Not done much work on the LED, the PDS took more time than I thought
 - Work on PDS document
 
 **Issues** :
-- 18650 Li-ion Batteries are to expensive, find an alternate.
+- 18650 Li-ion Batteries are too expensive, find an alternate.
 
 ---------------------------
 ### Artem Kulakevich:
