@@ -87,6 +87,7 @@ Not done much work on the LED, the PDS took more time than I thought
 - Select necessary components for the design.
 
 **Issues** :
+- None
 
 ---------------------
 ### Lance Kailiuli:
