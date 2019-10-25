@@ -77,12 +77,14 @@ Not done much work on the LED, the PDS took more time than I thought
 ### Ignacio Mejia-Rodriguez:
 ------------------------
 **Last Week**:
-
-
+- Conducted research for project selection.
+- Settled one of three choices (LED CUBE)
 
 **Next Week**:
-
-
+- Create preliminary schematic using KiCAD.
+- Import necessary libraries to continue on to the PCB.
+- Send schematic to team for review and editing.  
+- Select necessary components for the design.
 
 **Issues** :
 
