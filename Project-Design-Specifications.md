@@ -66,7 +66,7 @@ Figure 1:​ _Draft drawing of the design 1_
 
 ![Drawing 2](https://github.com/nnikolov3/ECE411/blob/master/Pictures/20191021_190235.jpg)
 
-Figure 2: _Draft drawing of the design 1_
+Figure 2: _Draft drawing of the design 2_
 
 ![Block Diagram](https://github.com/nnikolov3/ECE411/blob/master/Pictures/PDS%20Diagram-2.jpeg)
 
