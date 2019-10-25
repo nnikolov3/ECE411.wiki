@@ -21,7 +21,7 @@ MTCH101 Touch Sensor: https://www.digikey.com/product-detail/en/MTCH101T-I%2fOT/
 
 Microprocessor: http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf
 
-WS2812b LEDs: https://cdn-shop.adafruit.com/datasheets/WS2812.pdf
+WS2812b LEDs: https://www.kitronik.co.uk/pdf/WS2812B-LED-datasheet.pdf
 
 Gyro Scope Datasheet:http://www.invensense.com/wp-content/uploads/2015/02/MPU-6000-Datasheet1.pdf
 
