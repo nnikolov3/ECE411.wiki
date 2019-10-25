@@ -1,42 +1,36 @@
-## 10/24
+## 10/24 
 
+- Updated the PDS page in Wiki
+- The team discussed details about integrating the charger on the board
+- The team made chages to the LED datasheet
+- Weekly Meeting Agenda was created
 - Update to mechanical design to remove charge stand feature and convert to charge port on cube
+- Getting ready for the preliminary schematic
+- Sunday meeting was set
 
 ## 10/23
 
 - The main focus for the past few days is writing the PDS
-
 - Defined what DC to DC booster to use
-
 - Defined what voltage regulator to use
-
 - Reviewed and created the block diagram
-
 - Submitted homework
-
 - Using extensively Slack to coordinate and organize
-
-- Artem made an order from Digikey
-
+- Artem made an order from Digikey for microcontrollers
 - Ignacio has been actively reviewing the block diagram and working on schematic
-
 - Lance was working on the block diagram
-
 - Niko was trolling 
 
 **To DO**:
 
 - Update meeting agenda
-
 - Update tasks
-
 - Update budget
 
 ## 10/21
 
 - Artem tested the life of the battery by leaving the LEDs operating for more than four hours.
 He proved that the battery can supply enough power to keep the device operating for long hours.
-
 - Lance created a draft for the Cube:
 
 ![](https://github.com/nnikolov3/ECE411/blob/master/Pictures/20191021_190228.jpg)
@@ -47,25 +41,17 @@ He proved that the battery can supply enough power to keep the device operating 
 * Weekly meeting 
 
 - Defined Week 4 deliverables
-
 - Discussed Homework 2 and 3
-
 - Discussed Design specs
-
 - Artem tested gyroscope sensor and lights
-
 - Established a project timeline
-
 - Lance and Ignacio are responsible for the preliminary schematic
-
 - Nikolay and Artem are responsible for LED and gyro controller 
 
 Notes:
 
 - Need to decide if we need the capacitive sensor
-
 - Need to decide if we will keep the battery supply
-
 - Put reminders on Google Calendar
 
 ![](https://github.com/nnikolov3/ECE411/blob/master/Pictures/IMG_20191020_131826.jpg)
@@ -75,9 +61,7 @@ Notes:
 ## 10/17
 
 * Ignacio completed the homework 2 and it waits to be reviewed from the team
-
 * Need to create the Product Design Specification by next Thursday
-
 * Introduction to EAGLE - Saturday 9:00 am - 12:00
 
 
@@ -92,47 +76,33 @@ Artem Running 60 LED + Arduino off the one 3.7v battery
 
 **To do**
 1. Block Diagram for Project
-
 2. Write High Level Algorithm and Diagram for the LEDS and gyroscope
-
 3. Start prototyping and blink an LED ON/OFF
-
 4. Start thinking about the electrical part and schematic. PCBs? 
-
 5. Update Wiki - Homework - Diagram
 
   - Create a google docs
 
 6. Update Project Tasks for next week
-
 7. Install any software we might need
-
 8. Need to get more batteries 3.7 Lithium-Ion probably - Artem & Lance
-
 9. What money has been spent? Everyone should put down what has been purchased and share the cost and document the cost.
-
 10. Decide the LED sequence - to determine the power consumption
 
 
 **Done**
 
 1. In-depth review - Ignacio
-
 2. Gyroscope - Bought a Gyro (https://www.amazon.com/gp/product/B008BOPN40/ref=ppx_yo_dt_b_asin_title_o00_s02?ie=UTF8&psc=1) - Artem
-
 3. LEDs - WS2812b (https://www.amazon.com/gp/product/B01CDTED80/ref=ppx_od_dt_b_asin_title_s00?ie=UTF8&psc=1) - Artem
-
 4. Power and battery - 2100 mAh, 3.7v, Samsung Batteries + battery charger
 (https://www.amazon.com/gp/product/B01DRT4PWY/ref=ppx_yo_dt_b_asin_title_o00_s01?ie=UTF8&psc=1) - Artem
 
 **Notes**
 
 * Use Arduino for prototyping the project
-
 * Team agrees on project - Light Cube
-
 * [-] Touch sensor - I didn't buy a touch sensor - Artem
-
 * Changed planned MP from ATMega32U to ATmega 328p - Should be much easier to implement since we already have an Arduino board for prototyping.
 
 ## 10/12
@@ -140,41 +110,29 @@ Artem Running 60 LED + Arduino off the one 3.7v battery
 **Meeting Summary**
 
 * Defined the three main projects:
-
     1. Alarm Clock using ATmega32 Microcontroller
-
     2. 0-25V Digital Voltmeter using AVR Microcontroller
-
     3. LED light cube using capacitive touch and potentially gyroscope
 
  The candidate for the Practicum project is #3
 
 * Wiki is going to be in GitHub
-
 * Use the GitHub Project to organize our project
-
 * Reviewed the practicum project specs
-
 * Discussed high-level structure for hardware and software
 - Review Requirements
-
 	- One sensor
 		- Capacitive sensor
 		- Gyrcoscope
-	
 	- Actuators
 		- LED
-
 	- Processing 
-		- ATMega32U4 
-
+		- ATMega328-PU
 	- Two or more layer PCB
 		- Two layer
 		- 4 PCBs
-
 	- Documentation
 		- GitHub; Wiki
-
 	- Project Concept
 		- Pleasing light source
 		- Good Christmas present
@@ -183,9 +141,7 @@ Artem Running 60 LED + Arduino off the one 3.7v battery
 
  Software 
 		- Suggestion - LEDs will work as a Moore FSM
-
 **TO DO**:
-
 1. Artem - Gyroscope and Touchsensor and LEDs WS2812 - Thursday some information
 2. Lance - Batteries and power - Thursday 
 3. Ignacio - In-depth view of the project, LEDs - Thursday 
@@ -193,10 +149,8 @@ Artem Running 60 LED + Arduino off the one 3.7v battery
 5. Homework - By Monday night
 6. Slack on phone - Today 
 7. Start prototyping with breadboard - By next Weekend 
-
 **Challenges**: 
 - Power 
 - What LEDs to use
-
 
 **Notes**:
