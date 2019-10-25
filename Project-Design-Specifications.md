@@ -72,9 +72,9 @@ Figure 2: _Draft drawing of the design 1_
 
 Figure 3:​ _Light Cube block diagram_
 
-**Design specification**
+### Design specification
 
-### Electronics:
+#### Electronics:
 
 - Sensor - MPU6050 Module 3 Axis Analog Gyro Sensors and 3 Axis Accelerometer Module
 (Daughter Board)  [Datasheet for MPU6050 Here](http://www.invensense.com/wp-content/uploads/2015/02/MPU-6000-Datasheet1.pdf)
@@ -83,7 +83,7 @@ Figure 3:​ _Light Cube block diagram_
 
 - Actuator - LED - BTF-LIGHTING WS2812b [Datasheet for LED Here](https://cdn-shop.adafruit.com/datasheets/WS2812.pdf)
 
-### Power
+#### Power
 - 3.7V 2100 mAh Li-Ion Battery (or voltage equivalent)
 
 - 3.3v Voltage regulator - IC REG LINEAR 3.3V 150MA SOT23-5
@@ -97,7 +97,7 @@ Board) [Datasheet for charger Here](https://dlnmh9ip6v2uc.cloudfront.net/datashe
 
 - Development Environment - Arduino development environment
 
-### Arduino Libraries
+#### Arduino Libraries
 
 - FastLEDs - Addressable LED library
 
