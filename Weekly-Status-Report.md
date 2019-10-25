@@ -9,6 +9,7 @@
 - Imported necessary libraries to continue on to the PCB.
 - Sent schematic to team for review and editing.  
 - Selected necessary components for the design.
+- Finished PDS document
 
 **Next Week**:
 - Review and make final edits on the schematic.
