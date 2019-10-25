@@ -5,15 +5,20 @@
 ### Ignacio Mejia-Rodriguez:
 ------------------------
 **Last Week**:
-
-
+- Created preliminary schematic using KiCAD.
+- Imported necessary libraries to continue on to the PCB.
+- Sent schematic to team for review and editing.  
+- Selected necessary components for the design.
 
 **Next Week**:
-
-
+- Review and make final edits on the schematic.
+- Review component selection with team.
+- Create preliminary PCB layout.
+- Finish and submit Decision Making homework (FAUST)
+- Finish and submit preliminary schematic and pictures of prototype (GREENBERG)
 
 **Issues** :
-
+- Make sure team agrees on the charge board for our project.
 ---------------------
 ### Lance Kailiuli:
 
