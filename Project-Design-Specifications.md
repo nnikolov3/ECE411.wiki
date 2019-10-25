@@ -1,7 +1,5 @@
 # LED Acrylic Gyro-Cube
 
-# Homework 3 - PDS
-
 ## Authors: Artem Kulakevich, Ignacio Mejia, Nikolay Nikolov, Lance Kaliliuli
 
 ## Group # 1
@@ -28,9 +26,9 @@ According to the research, we conducted the average price for similar items are 
 
 1. The device must have 1 sensor.
 
- 2. The device must have 1 actuator.
+2. The device must have 1 actuator.
 
- 3. The device must have a processor that is programmable on the PCB.
+3. The device must have a processor that is programmable on the PCB.
 
 4. The device must be safe.
 
@@ -62,10 +60,17 @@ According to the research, we conducted the average price for similar items are 
 
 ### System Architecture
 
-Figure 1:​ _Draft drawings of the design_
+![Drawing 1](https://github.com/nnikolov3/ECE411/blob/master/Pictures/20191021_190228.jpg)
 
+Figure 1:​ _Draft drawing of the design 1_
 
-Figure 2:​ _Light Cube block diagram_
+![Drawing 2](https://github.com/nnikolov3/ECE411/blob/master/Pictures/20191021_190235.jpg)
+
+Figure 2: _Draft drawing of the design 1_
+
+![Block Diagram](https://github.com/nnikolov3/ECE411/blob/master/Pictures/PDS%20Diagram-2.jpeg)
+
+Figure 3:​ _Light Cube block diagram_
 
 **Design specification**
 
