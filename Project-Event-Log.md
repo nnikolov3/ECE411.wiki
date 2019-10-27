@@ -5,8 +5,6 @@
 ![Burning the boot loader to the microcontroller](https://github.com/nnikolov3/ECE411/blob/master/Pictures/IMG_20191027_100446.jpg)
 Picture 1: _Burning the bootloader from another Arduino_
 
-
-
 ![Components Placement](https://github.com/nnikolov3/ECE411/blob/master/Pictures/ECE_411_project.jpg)
 Picture 2: _Components placement_
 - Today we had our week 4 Weekly Meeting
