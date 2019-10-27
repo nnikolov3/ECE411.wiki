@@ -2,13 +2,13 @@
 ------
 []AHP
 
-[] **Preliminary Schematic is due next week**
+[x] **Preliminary Schematic is due next week**
 
-[]Pareto Charts
+[-]Pareto Charts
 
-[]Decision Matrix
+[-]Decision Matrix
 
-[] Discuss Homework 3 - Mark 
+[x] Discuss Homework 3 - Mark - Niko Will start today
 
 > ECE 411
 Fall 2019 Homework 3 Decision Making (Team Assignment)
@@ -18,7 +18,7 @@ State any assumptions and describe your choices for alternatives, criteria, and 
 Do not post this to your project wiki, but instead upload it to D2L. Upload a single PDF file containing all of your work.
 **Due 10/31 - 10 am**
 
-[] Discuss Homework 4 - Andrew
+[x] Discuss Homework 4 - Andrew
 
 > Practicum Homework #4: Breadboard Prototype and Preliminary Schematic
 
@@ -45,7 +45,7 @@ Do you have questions or comments on this homework assignment? P​ lease commen
 
  Board PCB
 
-[] Create a preliminary schematic for the PCB - Ignacio, Lance
+[x] Create a preliminary schematic for the PCB - Ignacio, Lance
 
 [x] Get one more Arduino and sensor and work on code - Niko
 
