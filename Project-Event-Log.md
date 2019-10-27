@@ -3,6 +3,7 @@
 **Pictures from the event**:
 
 ![Burning the boot loader to the microcontroller](https://github.com/nnikolov3/ECE411/blob/master/Pictures/IMG_20191027_100446.jpg)
+Picture 1: _Burning the bootloader from another Arduino_
 
 - Today we had our week 4 Weekly Meeting
 - Artem started burning the bootloader on the ATmega328P
