@@ -21,6 +21,7 @@ The primary customer group for the project is early adolescents and college stud
 
 According to the research, we conducted the average price for similar items are between $16 and $30. However, none of the items in the category had the same features as our product, and most of the competitive products were significantly smaller. Our product has a considerably ampler size than the competition. It will be powered by a Li-Ion battery that provides more than two hours of continuous operation. Moreover, it supports a variety of modes for operation. The price we intend to market our product is in the range of $35.
 
+![Requirements](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/Requirements.png)
 
 ### External Requirements:
 
