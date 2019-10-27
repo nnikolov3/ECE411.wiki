@@ -1,19 +1,32 @@
 ## 10/27
 
-**Pictures from the event**:
+**Pictures and videos from the event**:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/5itZZe5h_P4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![](http://img.youtube.com/vi/5itZZe5h_P4/0.jpg)](http://www.youtube.com/watch?v=5itZZe5h_P4 "")
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/b6f5B4uoF5c" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+Video 1: _Demo using the ATmega328p after loading the bootloader using gyroscope and LEDs_
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/3JxsdiwM4KE" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-![Burning the boot loader to the microcontroller]
 
-(https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/IMG_20191027_100446.jpg)
+
+
+[![](http://img.youtube.com/vi/3JxsdiwM4KE/0.jpg)](http://www.youtube.com/watch?v=3JxsdiwM4KE "")
+
+Picture 2: _Demo using the ATmega328p_
+
+
+
+[![](http://img.youtube.com/vi/b6f5B4uoF5c/0.jpg)](http://www.youtube.com/watch?v=b6f5B4uoF5c "")
+
+Picture 3: _Initial run after loading the bootloader to the ATmega328p_
+
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/IMG_20191027_100446.jpg)
 Picture 1: _Burning the bootloader from another Arduino_
+
 
 ![Components Placement](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/ECE_411_project.jpg)
 Picture 2: _Components placement_
+
 - Today we had our week 4 Weekly Meeting
 - Artem started burning the bootloader on the ATmega328P
 - Ignacio is done with the preliminary schematic
