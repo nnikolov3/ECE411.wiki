@@ -26,18 +26,31 @@ Do not post this to your project wiki, but instead upload it to D2L. Upload a si
 
 Part 1: Breadboard Prototype
 By now, you should have a breadboard prototype. This means some kind of off-the-shelf collection of wires and jumpers and breadboards, and it probably looks like a mess. Celebrate your engineering mess by taking a picture of this and posting it to your collab site. Bonus points: write up a short, current status report of your project with the picture in the status report. More bonus points: video of something vaguely working, like lights blinking.
-Send the URL of the picture on your collab site to Eric Ruhl <​eruhl@pdx.edu​>. Part 2: Preliminary Schematic
+Send the URL of the picture on your collab site to Eric Ruhl <eruhl@pdx.edu>. Part 2: Preliminary Schematic
 Make sure your schematic is checked in. It should have all of your major components in it, including power supply, sensor, controller, and actuator. It should have some text and notes, and maybe some todos on it and question marks and what not; remember, it has to be preliminary, it doesn't have to be final. Make sure this is checked in to your collab site.
 Send the URL of your schematic file on your collab site to Eric Ruhl <​eruhl@pdx.edu​>. If your schematic is not​ in EAGLE, then you must post a PDF of your preliminary schematic.
 Do you have questions or comments on this homework assignment? P​ lease comment on them​!!
 
-[] Did we meet week 4 objectives?
+[x] Did we meet week 4 objectives? Overall yes
 
 *What was agreed on*:
 - Week 4: preliminary schematic, higher-level algorithm and code, figure out how to talk to LED and do parallel things from Arduino
 
 *What is for next week*:
 - Week 5: Review preliminary drawing, mechanical design parts, figure out how to talk to LED and do parallel things from Arduino, order more microcontrollers
+
+  - Agree on components
+  - Microcontrollers​ are ordered
+  - Order gyroscopes
+  - Mechanical Design 
+  - How to secure PCB,​ charge board and battery
+  - How the component placement on PCB
+  - Opaque Acrylic 
+  - Layout for the board - Ignacio
+  - Mechanical Parts - Lance - drawing
+  - Organize components - Artem
+  - Homework
+  - Talk to Faust
 
 **Week 4**:
 
@@ -49,8 +62,7 @@ Do you have questions or comments on this homework assignment? P​ lease commen
 
 [x] Get one more Arduino and sensor and work on code - Niko
 
-[] Questions about boards to Andrew :
-
+[] Questions about boards to Mark: 
   Google Hangouts for about half an hour:
 	- PCB Layout 
 
@@ -66,11 +78,11 @@ High level block diagram complete.  Minor changes need to be made.
 [-] Lance batteries research
 New batteries ordered.  ETA Oct 31st
 
-[] Midterms next week
+[x] Midterms next week
 
-[] Define next weeks goals
+[x] Define next weeks goals
 
-[] Take pictures and update wiki
+[x] Take pictures and update wiki
 
 ## 10/17 - Week 3
 -----
