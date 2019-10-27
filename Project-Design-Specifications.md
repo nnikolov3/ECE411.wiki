@@ -60,15 +60,15 @@ According to the research, we conducted the average price for similar items are 
 
 ### System Architecture
 
-![Drawing 1](https://github.com/nnikolov3/ECE411/blob/master/Pictures/20191021_190228.jpg)
+![Drawing 1](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Video/20191021_190228.jpg)
 
 Figure 1:​ _Draft drawing of the design 1_
 
-![Drawing 2](https://github.com/nnikolov3/ECE411/blob/master/Pictures/20191021_190235.jpg)
+![Drawing 2](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Video/20191021_190235.jpg)
 
 Figure 2: _Draft drawing of the design 2_
 
-![Block Diagram](https://github.com/nnikolov3/ECE411/blob/master/Pictures/PDS%20Diagram-2.jpeg)
+![Block Diagram](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Video/PDS%20Diagram-2.jpeg)
 
 Figure 3:​ _Light Cube block diagram_
 
