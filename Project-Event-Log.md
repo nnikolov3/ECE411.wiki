@@ -27,6 +27,10 @@ Picture 1: _Burning the bootloader from another Arduino_
 ![Components Placement](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/ECE_411_project.jpg)
 Picture 2: _Components placement_
 
+
+![Pin layout](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/IMG_20191027_115636.jpg)
+Picture 3:_Pin Layout_
+
 - Today we had our week 4 Weekly Meeting
 - Artem started burning the bootloader on the ATmega328P
 - Ignacio is done with the preliminary schematic
