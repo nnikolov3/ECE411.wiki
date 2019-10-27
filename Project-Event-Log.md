@@ -2,10 +2,10 @@
 
 **Pictures from the event**:
 
-![Burning the boot loader to the microcontroller](https://github.com/nnikolov3/ECE411/blob/master/Pictures and Videos/IMG_20191027_100446.jpg)
+![Burning the boot loader to the microcontroller](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/IMG_20191027_100446.jpg)
 Picture 1: _Burning the bootloader from another Arduino_
 
-![Components Placement](https://github.com/nnikolov3/ECE411/blob/master/Pictures and Videos/ECE_411_project.jpg)
+![Components Placement](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/ECE_411_project.jpg)
 Picture 2: _Components placement_
 - Today we had our week 4 Weekly Meeting
 - Artem started burning the bootloader on the ATmega328P
@@ -20,7 +20,7 @@ TODO for the following week:
   - Microcontrollers are ordered
   - Order gyroscopes
   - Mechanical Design 
-  - How to secure PCB,​ charge board and battery
+  - How to secure PCB, charge board and battery
   - How the component placement on PCB
   - Opaque Acrylic 
   - Layout for the board - Ignacio
@@ -33,7 +33,7 @@ TODO for the following week:
 
 - Updated the PDS page in Wiki
 - The team discussed details about integrating the charger on the board
-- The team made chages to the LED datasheet
+- The team made changes​ to the LED datasheet
 - Weekly Meeting Agenda was created
 - Update to mechanical design to remove charge stand feature and convert to charge port on cube
 - Getting ready for the preliminary schematic
@@ -64,9 +64,9 @@ TODO for the following week:
 He proved that the battery can supply enough power to keep the device operating for long hours.
 - Lance created a draft for the Cube:
 
-![](https://github.com/nnikolov3/ECE411/blob/master/Pictures/20191021_190228.jpg)
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/20191021_190228.jpg)
 
-![](https://github.com/nnikolov3/ECE411/blob/master/Pictures and Videos/20191021_190235.jpg)
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/20191021_190235.jpg)
 
 ## 10/20
 * Weekly meeting 
@@ -85,9 +85,9 @@ Notes:
 - Need to decide if we will keep the battery supply
 - Put reminders on Google Calendar
 
-![](https://github.com/nnikolov3/ECE411/blob/master/Pictures and Videos/IMG_20191020_131826.jpg)
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/IMG_20191020_131826.jpg)
 
-![](https://github.com/nnikolov3/ECE411/blob/master/Pictures and Videos/IMG_20191020_131809.jpg)
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/IMG_20191020_131809.jpg)
 
 ## 10/17
 
@@ -100,7 +100,7 @@ Notes:
 
 Artem Running 60 LED + Arduino off the one 3.7v battery
 
-![](https://github.com/nnikolov3/ECE411/blob/master/Pictures and Videos/img_20191016_092339-2.jpg)
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/img_20191016_092339-2.jpg)
 
 
 ## 10/15
