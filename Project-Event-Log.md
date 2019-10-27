@@ -1,3 +1,16 @@
+## 10/27
+
+- Today we had our week 4 Weekly Meeting
+- Artem started burning the bootloader on the ATmega328P
+- Ignacio is done with the preliminary chematic
+- Lance is reviewing the design for schematic and developing the housing for the PCB in the cube
+- Niko is doing the HW and will work on the algorithm for LED
+- Last week progress has agreed to be good and ahead
+
+Below is the TO DO for the following week:
+
+
+
 ## 10/24 
 
 - Updated the PDS page in Wiki
