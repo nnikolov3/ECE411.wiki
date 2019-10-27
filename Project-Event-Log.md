@@ -2,14 +2,25 @@
 
 - Today we had our week 4 Weekly Meeting
 - Artem started burning the bootloader on the ATmega328P
-- Ignacio is done with the preliminary chematic
+- Ignacio is done with the preliminary schematic
 - Lance is reviewing the design for schematic and developing the housing for the PCB in the cube
 - Niko is doing the HW and will work on the algorithm for LED
 - Last week progress has agreed to be good and ahead
 
-Below is the TO DO for the following week:
+TODO for the following week:
 
-
+  - Agree on components
+  - Microcontrollers​ are ordered
+  - Order gyroscopes
+  - Mechanical Design 
+  - How to secure PCB,​ charge board and battery
+  - How the component placement on PCB
+  - Opaque Acrylic 
+  - Layout for the board - Ignacio
+  - Mechanical Parts - Lance - drawing
+  - Organize components - Artem
+  - Homework
+ 
 
 ## 10/24 
 
