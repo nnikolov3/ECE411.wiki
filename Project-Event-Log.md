@@ -2,10 +2,10 @@
 
 **Pictures from the event**:
 
-![Burning the boot loader to the microcontroller](https://github.com/nnikolov3/ECE411/blob/master/Pictures/IMG_20191027_100446.jpg)
+![Burning the boot loader to the microcontroller](https://github.com/nnikolov3/ECE411/blob/master/Pictures and Videos/IMG_20191027_100446.jpg)
 Picture 1: _Burning the bootloader from another Arduino_
 
-![Components Placement](https://github.com/nnikolov3/ECE411/blob/master/Pictures/ECE_411_project.jpg)
+![Components Placement](https://github.com/nnikolov3/ECE411/blob/master/Pictures and Videos/ECE_411_project.jpg)
 Picture 2: _Components placement_
 - Today we had our week 4 Weekly Meeting
 - Artem started burning the bootloader on the ATmega328P
@@ -17,7 +17,7 @@ Picture 2: _Components placement_
 TODO for the following week:
 
   - Agree on components
-  - Microcontrollers​ are ordered
+  - Microcontrollers are ordered
   - Order gyroscopes
   - Mechanical Design 
   - How to secure PCB,​ charge board and battery
@@ -66,7 +66,7 @@ He proved that the battery can supply enough power to keep the device operating 
 
 ![](https://github.com/nnikolov3/ECE411/blob/master/Pictures/20191021_190228.jpg)
 
-![](https://github.com/nnikolov3/ECE411/blob/master/Pictures/20191021_190235.jpg)
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures and Videos/20191021_190235.jpg)
 
 ## 10/20
 * Weekly meeting 
@@ -85,9 +85,9 @@ Notes:
 - Need to decide if we will keep the battery supply
 - Put reminders on Google Calendar
 
-![](https://github.com/nnikolov3/ECE411/blob/master/Pictures/IMG_20191020_131826.jpg)
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures and Videos/IMG_20191020_131826.jpg)
 
-![](https://github.com/nnikolov3/ECE411/blob/master/Pictures/IMG_20191020_131809.jpg)
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures and Videos/IMG_20191020_131809.jpg)
 
 ## 10/17
 
@@ -100,7 +100,7 @@ Notes:
 
 Artem Running 60 LED + Arduino off the one 3.7v battery
 
-![](https://github.com/nnikolov3/ECE411/blob/master/Pictures/img_20191016_092339-2.jpg)
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures and Videos/img_20191016_092339-2.jpg)
 
 
 ## 10/15
@@ -132,7 +132,7 @@ Artem Running 60 LED + Arduino off the one 3.7v battery
 **Notes**
 
 * Use Arduino for prototyping the project
-* Team agrees on project - Light Cube
+* Team agrees on the ​project - Light Cube
 * [-] Touch sensor - I didn't buy a touch sensor - Artem
 * Changed planned MP from ATMega32U to ATmega 328p - Should be much easier to implement since we already have an Arduino board for prototyping.
 
