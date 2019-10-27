@@ -2,7 +2,14 @@
 
 **Pictures from the event**:
 
-![Burning the boot loader to the microcontroller](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/IMG_20191027_100446.jpg)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/5itZZe5h_P4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/b6f5B4uoF5c" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/3JxsdiwM4KE" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+![Burning the boot loader to the microcontroller]
+
+(https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/IMG_20191027_100446.jpg)
 Picture 1: _Burning the bootloader from another Arduino_
 
 ![Components Placement](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/ECE_411_project.jpg)
