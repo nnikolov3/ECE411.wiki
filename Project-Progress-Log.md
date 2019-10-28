@@ -1,5 +1,9 @@
 ## 10/27
 
+**Preliminary Schematic**
+
+![Preliminary Schematic](https://github.com/nnikolov3/ECE411/blob/master/Schematics/ECE_411_project.png)
+
 **Pictures and videos from the meeting**:
 
 [![](http://img.youtube.com/vi/5itZZe5h_P4/0.jpg)](http://www.youtube.com/watch?v=5itZZe5h_P4 "")
