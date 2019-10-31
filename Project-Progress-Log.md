@@ -2,6 +2,17 @@
 Preliminary cube ME drawing done
 Prototype cube built to validate dimensions
 
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/20191030_160852.jpg)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/20191030_160920.jpg)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/20191030_161455.jpg)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/20191030_161500.jpg)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/20191030_161508.jpg)
+
+
 ## 10/27
 
 **Preliminary Schematic**
