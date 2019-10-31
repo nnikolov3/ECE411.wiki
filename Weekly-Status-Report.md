@@ -5,11 +5,16 @@
 ### Ignacio Mejia-Rodriguez:
 ------------------------
 **Last Week**:
+- Reviewed and made final edits on the schematic.
+- Agreed on component selection with team.
+- Preliminary PCB layout in progress. 
+- Finished and submitted Decision Making homework (FAUST).
+- Finished and submitted preliminary schematic and pictures of prototype (GREENBERG).
 
 
 **Next Week**:
-
-
+- Finalize PCB layout. 
+- Review layout with team.
 **Issues** :
 
 ---------------------
