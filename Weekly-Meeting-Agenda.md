@@ -3,6 +3,19 @@
 **Overall Objectives**
  Board PCB
 
+* Homeworks
+Only homework for Mark
+
+ECE 411
+`Fall 2019 Homework 4 Project Schedule (Team Assignment)`
+`Create a comprehensive project schedule for your term project using a suitable project scheduling tool (e.g. Microsoft Project). Use hierarchy and concurrent engineering, and adhere to the guidelines for schedules as described in class. You will be graded according to the project schedule rubric found on the Forms page of the PSU ECE Capstone web site (www.ece.pdx.edu/~faustm/capstone).`
+`Perform balancing and load-leveling. Make sure your schedule has been reviewed in a team meeting and that all project team members have approved it.`
+`Post the schedule to your project wiki and upload it to D2L. Be sure to identify the application if you’re not using Microsoft Project.`
+
+- More midterms?
+- Did we meet our objectives?
+- What needs more attention?
+
 * Midterms so we are taking it slower
 
 [] Keep improving the schematic
@@ -13,9 +26,9 @@
 
 [x] HW for Andrew is done
 
-[]Agree on components
+[ ] Agree on components
 
-[] Order gyroscopes
+[]  Order gyroscopes
 
 [x] Mechanical Design
 
