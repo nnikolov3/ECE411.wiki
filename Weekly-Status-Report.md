@@ -15,15 +15,18 @@
 ---------------------
 ### Lance Kailiuli:
 
-**Last Week**:
-
+**This Week**:
+- Finished hand drawing ME diagram
+- verify dimensions with prototype build
+- work on finalized ME drawing
+- determine BOM for cube and stand construction
 
 **Next Week**:
-
-
+- work with Ignacio on board layout
+- make necessary ME drawing changes based on teams feedback
 
 **Issues** :
-
+- need to determine acrylic material specs (thickness)
 
 ---------------------------
 ### Artem Kulakevich:
@@ -87,8 +90,9 @@ Notes:
 - Ordered new batteries, ETA OCT 31st
 
 **Next Week**:
-
-
+- Work on the preliminary ME drawing for cube and stand
+- determine BOM for building cube and stand
+- plan to obtain materials
 
 **Issues** :
 - Charge board circuit unclear.  Prototype circuit utilizes out+ and out- to supply the voltage regulator. The current project proposal, using a charging stand, does not allow the use of these terminations.
