@@ -26,6 +26,7 @@ ECE 411
 - What is the most important thing that has to be accomplished next week?
 
 * Midterms so we are taking it slower
+
 **What was set last week for deliverables**
 
 [] Keep improving the schematic
