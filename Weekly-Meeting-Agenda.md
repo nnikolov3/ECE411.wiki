@@ -1,9 +1,10 @@
 ## 11/3 - Week 5
-
+----
 **Overall Objectives**
  Board PCB
 
 * Homeworks
+
 Only homework for Mark
 
 ECE 411
@@ -15,8 +16,17 @@ ECE 411
 - More midterms?
 - Did we meet our objectives?
 - What needs more attention?
+- How we are doing with the PCB?
+  * Layout
+  * Other details
+- Use MS Project
+  * Who is going to do it and keep track?
+- Tasks for next week
+  * What , Who, When, Where
+- What is the most important thing that has to be accomplished next week?
 
 * Midterms so we are taking it slower
+**What was set last week for deliverables**
 
 [] Keep improving the schematic
 
