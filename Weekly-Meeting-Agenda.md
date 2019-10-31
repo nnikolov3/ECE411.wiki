@@ -1,6 +1,5 @@
-## 11/3
+## 11/3 - Week 5
 
-*Week 5*:
 **Overall Objectives**
  Board PCB
 
