@@ -1,3 +1,7 @@
+## 10/30
+Preliminary cube ME drawing done
+Prototype cube built to validate dimensions
+
 ## 10/27
 
 **Preliminary Schematic**
