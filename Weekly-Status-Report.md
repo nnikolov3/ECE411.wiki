@@ -15,7 +15,9 @@
 **Next Week**:
 - Finalize PCB layout. 
 - Review layout with team.
+
 **Issues** :
+None
 
 ---------------------
 ### Lance Kailiuli:
