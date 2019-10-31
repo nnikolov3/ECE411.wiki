@@ -1,6 +1,6 @@
 # LED Acrylic Gyro-Cube
 
-## Authors: Artem Kulakevich, Ignacio Mejia, Nikolay Nikolov, Lance Kaliliuli
+## Authors: Artem Kulakevich, Ignacio Mejia, Nikolay Nikolov, Lance Kailiuli
 
 ## Group # 1
 
