@@ -1,3 +1,38 @@
+## 11/3
+
+*Week 5*:
+**Overall Objectives**
+ Board PCB
+
+* Midterms so we are taking it slower
+
+[] Keep improving the schematic
+
+[] LED algorithms
+
+[x] HW for Mark
+
+[x] HW for Andrew is done
+
+[]Agree on components
+
+[] Order gyroscopes
+
+[x] Mechanical Design
+
+[] How to secure PCB,​ charge board and battery
+
+[] How the component placement on PCB
+
+[] Opaque Acrylic
+
+[] Layout for the board - Ignacio
+
+[x] Mechanical Parts - Lance - drawing
+
+[] Organize components - Artem
+
+
 ## 10/20 - Week 4
 ------
 []AHP
