@@ -34,7 +34,7 @@ None
 
 **Issues** :
 - need to determine acrylic material specs (thickness)
-
+- Niko checked with EPL and determined we would use 1/8" thick stock
 ---------------------------
 ### Artem Kulakevich:
 
