@@ -53,19 +53,18 @@ None
 
 Notes:
 
+**This Week**:
 
-**Last Week**:
-
+- Updated Wiki
+- Got Acrylic Samples
+- Researched the 3D printing
+- Worked on LED Algorithm
 
 **Next Week**:
+- Determine how to 3D print the stand
+- Worked more on the code
 
 **Issues** :
-
-
-
-
-
-
 
 --------------------------------
 ## Project Week 4:
