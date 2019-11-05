@@ -1,3 +1,6 @@
+## 11/04
+ME drawing and BOM submitted
+
 ## 10/30
 Preliminary cube ME drawing done
 Prototype cube built to validate dimensions
