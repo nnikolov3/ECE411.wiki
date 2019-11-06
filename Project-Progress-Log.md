@@ -1,6 +1,8 @@
 ## 11/04
 ME drawing and BOM submitted
 
+![Mechanics BOM](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/20191105_185958.jpg)
+
 ## 11/04
 
 Weekly Meeting notes:
@@ -8,21 +10,21 @@ Weekly Meeting notes:
    - We want to know it it sends to LEDs and receives from LEDs
 - Switch capacitors, use through hole
 - Order parts
-- Plan for through hole for the 0.1u capacitors
-- Discussed how we are going to get the rest of capcitors
-- Add description for parts
+- Plan for through-hole for the 0.1u capacitors
+- Discussed how we are going to get the rest of capacitors
+- Add a description for parts
 - Went over BOM
-- We need to send the gerber file to oshpark
+- We need to send the gerbert file to oshpark
 - The team has more midterm 
    -2 More Midterms Artem
   - 2 More Midterms Ignacio
   - 1 More Niko
 - PCB
-    Add through holes
+    Add through-holes
     Add zero ohm resistors
     Add contact pads for reset
     Print gerbert 
-- Went throught the layout checklist
+- Went through the layout checklist
 - Getting rid of a pin and adding a trace for the interrupt 
 - Artem created the Gantt Chart
 
