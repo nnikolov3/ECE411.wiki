@@ -1,3 +1,42 @@
+## 11/ 10 - Week 6
+
+### Homeworks
+#### Mark - Homework 5
+
+  ECE 411
+  Fall 2019
+  Homework 5
+  System Design: Functional Decomposition (Team Assignment)
+  Draw a high level block diagram of your practicum project showing all inputs and outputs.
+  Draw a next-level block diagram showing the principal components or modules of your project along with the interconnections between them.
+  For each component or module in the next-level block diagram, create a top-level block diagram of that component or module that describes its functionality, inputs, and outputs.
+  Consult the textbook and lecture slides for proper format for capturing the block diagram and describing inputs and outputs.
+  Post these to your project wiki and upload to D2L a single PDF file containing them.
+
+#### Andrew // Need to be added
+
+### Topics to discuss
+- Printing the PCB 
+  - Niko : I suggest to order one and pay $20 each person, and have one early instead of waiting for 11/20
+
+- Artem and Nikolay will have to start actively colaborate to start having functional code
+  - Niko : I suggest at least all of us discuss the code flow ( flow chart) and high level code 
+
+- Mechanical Parts: Do we need anything else? Does everyone agree on size, materials etc 
+- Midterms, Labs, Family stuff - check everyone's resources and adjust
+- How did we do last week?
+- Milestones? Which is our next milestone?
+- Any components missing?
+- Solder Paste Stensills
+
+### To DO:
+1. Update Weekly the individual reports 
+2. Update Wiki
+3. Homeworks
+4. Email Eric with homework
+5. Artem - Organize components
+
+
 ## 11/3 - Week 5
 ----
 **Overall Objectives**
@@ -29,27 +68,27 @@ ECE 411
 
 **What was set last week for deliverables**
 
-[] Keep improving the schematic
+[x] Keep improving the schematic
 
-[] LED algorithms
+[Nope] LED algorithms
 
 [x] HW for Mark
 
 [x] HW for Andrew is done
 
-[ ] Agree on components
+[x] Agree on components
 
-[]  Order gyroscopes
+[x]  Order gyroscopes
 
 [x] Mechanical Design
 
-[] How to secure PCB,​ charge board and battery
+[x] How to secure PCB,​ charge board and battery
 
-[] How the component placement on PCB
+[x] How the component placement on PCB
 
-[] Opaque Acrylic
+[x] Opaque Acrylic
 
-[] Layout for the board - Ignacio
+[x] Layout for the board - Ignacio
 
 [x] Mechanical Parts - Lance - drawing
 
