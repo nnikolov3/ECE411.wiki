@@ -1,3 +1,6 @@
+## Gantt Chart 
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Project_management/project%20plan%20rev3.PNG)
 
 ## 11/7
 ### Load-Leveling and Perform Balancing
