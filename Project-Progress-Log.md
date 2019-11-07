@@ -1,3 +1,8 @@
+## 11/07
+- The team finalized the Gantt Chart and completed Load-leveling
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Project_management/project%20plan%20rev3.PNG)
+
 ## 11/04
 ME drawing and BOM submitted
 
