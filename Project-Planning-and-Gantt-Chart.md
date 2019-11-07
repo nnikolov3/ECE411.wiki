@@ -1,3 +1,8 @@
+
+
+
+
+## Dividing the project by week
 ------------
 - **Week 2**: Pick Project and define the scope
 
