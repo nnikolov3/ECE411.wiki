@@ -1,4 +1,54 @@
 --------------------------------
+## Project Week 6:
+
+### Ignacio Mejia-Rodriguez:
+------------------------
+**This Week**:
+
+**Next Week**:
+
+**Issues** :
+None
+
+---------------------
+### Lance Kailiuli:
+
+**This Week**:
+
+
+**Next Week**:
+
+
+**Issues** :
+
+---------------------------
+### Artem Kulakevich:
+
+**This Week**:
+
+
+**Next Week**:
+
+
+
+**Issues** :
+
+
+---------------------
+### Nikolay Nikolov:
+
+Notes:
+
+**This Week**:
+
+
+
+**Next Week**:
+
+
+**Issues** :
+
+--------------------------------
 ## Project Week 5:
 
 
