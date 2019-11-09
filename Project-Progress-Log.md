@@ -1,3 +1,10 @@
+## 11/09
+3D design for the charging station
+
+![3D design version 1](https://github.com/nnikolov3/ECE411/blob/master/Schematics/cube%20charging%20station.png)
+
+
+
 ## 11/07
 - The team finalized the Gantt Chart and completed Load-leveling
 
@@ -13,7 +20,7 @@ ME drawing and BOM submitted
 Weekly Meeting notes:
 - Add probe points on the PCB 
    - We want to know it it sends to LEDs and receives from LEDs
-- Switch capacitors, use through hole
+- Switch capacitors, use through-hole
 - Order parts
 - Plan for through-hole for the 0.1u capacitors
 - Discussed how we are going to get the rest of capacitors
