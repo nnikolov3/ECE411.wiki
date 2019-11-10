@@ -13,7 +13,24 @@
   Consult the textbook and lecture slides for proper format for capturing the block diagram and describing inputs and outputs.
   Post these to your project wiki and upload to D2L a single PDF file containing them.
 
-#### Andrew // Need to be added
+#### Due Thursday 11/14 by class
+1. Create a Bill of Materials (BOM) of parts on your PCB for your project.
+a. Required columns: Quantity, reference designators, manufacturer, manufacturer's part
+number, description
+b. See example BOMs in the Example files in the ATMEGA328P and ATMEGA32U4 example
+projects.
+c. Note that EAGLE users can do a 'run bom' and then choose List Type: 'Values'.
+d. This means you'll have to choose actual parts this week. That can take some time.
+e. Make sure your parts are in stock!!
+2. Rough draft of your schematic and layout
+a. You have another week to polish your schematic and layout. By next Thursday, it should be
+in "rough draft" state: all your blocks should be in the schematic and the layout should be
+mostly complete.
+3. Week one of two for design reviews
+a. By Thursday 11/28 you must have another team design review your board.
+b. You must take detailed notes during the design review of your board, and post these notes
+to your collaboration site.
+
 
 ### Topics to discuss
 - Printing the PCB 
