@@ -2,6 +2,18 @@
 
  - System Design and Functional Decomposition
 
+#### LED State Diagram transitioning to Mode 1 and Mode 2
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/meeting_11_10/led_state_diagram_1.jpg)
+
+#### LED Mode 1 State Diagram:
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/meeting_11_10/led_mode_1_state_diagram.jpg)
+
+#### Gyro Sensor Level 0:
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/meeting_11_10/guro_level_0.jpg)
+
 #### Artem designing Level 1 for Power Supply and explaining how it works
 
 ![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/meeting_11_10/artem_battery_supply_4.jpg)
@@ -71,6 +83,12 @@ Weekly Meeting notes:
 - Went through the layout checklist
 - Getting rid of a pin and adding a trace for the interrupt 
 - Artem created the Gantt Chart
+
+#### Artem Discussing Gantt Chart
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/gant_chart2.jpg)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/gantt_chart.jpg)
 
 - Discussed the Gant Chart
   - Load leveling - 
