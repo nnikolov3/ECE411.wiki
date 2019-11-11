@@ -1,3 +1,35 @@
+## 11/10
+
+ - System Design and Functional Decomposition
+
+#### Artem designing Level 1 for Power Supply and explaining how it works
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/meeting_11_10/artem_battery_supply_4.jpg)
+
+#### Artem designing Level 1 for Power Supply
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/meeting_11_10/artem_battery_supply_3.jpg)
+
+#### Artem designing Level 1 for Power Supply
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/meeting_11_10/artem_battery_supply_2.jpg)
+
+#### Artem designing Level 0 for Power Supply
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/meeting_11_10/artem_battery_supply_design.jpg)
+
+#### Final Diagram for Level 1
+
+![Design for Level 1:](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/meeting_11_10/final_light_cube_level_1.jpg)
+
+#### Artem designing Level 1 for the practicum project
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/meeting_11_10/light_cube_level_0_development.jpg)
+
+#### Level 1:
+
+![Level 1:](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/meeting_11_10/light_cube_level_0.jpg)
+
+
 ## 11/09
 3D design for the charging station
 
