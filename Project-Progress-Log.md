@@ -2,6 +2,19 @@
 
  - System Design and Functional Decomposition
 
+Level:0
+- Draw  a rectangle
+- Module : Light Cube
+- Inputs: Power 5V DC, User Motion Control:variable
+- Outputs: LED with 5V peak
+- Functionality: Use functionality from PDS
+- Check datasheet for LED
+
+Level1:
+1. Power Supply + arrow for Power
+2. Draw a big box
+3. Draw each component
+
 #### LED State Diagram transitioning to Mode 1 and Mode 2
 
 ![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/meeting_11_10/led_state_diagram_1.jpg)
