@@ -86,7 +86,6 @@ Weekly Meeting notes:
 
 #### Artem Discussing Gantt Chart
 
-![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/gant_chart2.jpg)
 
 ![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/gantt_chart.jpg)
 
