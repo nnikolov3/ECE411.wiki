@@ -1,6 +1,11 @@
 ## 11/10
 
- - System Design and Functional Decomposition
+Discussed during the meeting:
+- BOM
+- Charging pins
+- Started the physical prototype of the cube
+
+### System Design and Functional Decomposition
 
 Level 0:
 - Draw  a rectangle
