@@ -2,7 +2,7 @@
 
  - System Design and Functional Decomposition
 
-Level:0
+Level 0:
 - Draw  a rectangle
 - Module : Light Cube
 - Inputs: Power 5V DC, User Motion Control:variable
@@ -10,7 +10,7 @@ Level:0
 - Functionality: Use functionality from PDS
 - Check datasheet for LED
 
-Level1:
+Level 1:
 1. Power Supply + arrow for Power
 2. Draw a big box
 3. Draw each component
