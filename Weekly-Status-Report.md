@@ -14,13 +14,13 @@ None
 ### Lance Kailiuli:
 
 **This Week**:
-
+Build prototype cube with BOM to validate.
 
 **Next Week**:
-
+Possibly start to solder components onto PCB's
 
 **Issues** :
-
+built first prototype wrong (will not be a perfect cube).  Dims still accommodate design with little to no effect.
 ---------------------------
 ### Artem Kulakevich:
 
