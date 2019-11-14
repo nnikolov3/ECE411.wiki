@@ -1,3 +1,39 @@
+## 11/14 - Week 7
+
+
+Homework for Mark:
+> 
+ECE 411
+Fall 2019 Homework 6 System Design: Modeling (Team Assignment)
+Consider the vaccine monitoring system described in class. 
+
+You will need to do some thinking and high level design and decision making, perhaps with assumptions in order to do this assignment. Document any assumptions or decisions you make.
+
+[20] Draw a UML physical view of the entire system (temperature sensors, server, DB, users) with as much detail and specificity as you can.
+
+[20] Write a UML class diagram to describe the data that resides on the server.
+
+[20] Write a UML use case description for “Adding a Vaccine Temperature Sensor” to describe the action of adding a new temperature sensor. It should be detailed and comprehensive.
+
+[20] Write a detailed UML activity or interaction view for the temperature sensor to periodically wake up, sense temperature and send to the database. Include any actions that need to take place on the server/database side.
+
+[20] Write the specification for the HTTP GET string that will be used by the vaccine temperature monitor and the database to communicate temperature samples. Be brief but unambiguous. It should be clear enough that two individuals, one working on the server side (writing code to parse the string and put the appropriate values in the database), and another working on the temperature monitor code (responsible for the code to output the HTTP GET URL string), can do their work independently and have confidence that when integrated, their code will work together.
+
+Upload these as PDF files to D2L. Do not post them to your project Wiki. 
+
+>
+
+Homework for Mark
+>
+
+
+
+
+>
+
+
+
+
 ## 11/ 10 - Week 6
 
 ### Homeworks
