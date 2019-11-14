@@ -1,5 +1,13 @@
 ## 11/14 - Week 7
 
+- Need to make sure we say what our board does
+- We need to be prepared for the question during our presentation
+- Do we have any pins that need to make sure we have to ground?
+- Do we need any decoupling caps?
+- Vias for the ground? Stitching for vias?
+- Power supply ranges displayed on the board 
+- Adding notes on our board
+
 # Upload the board by class next Thursday !!!!
 
 - Test points
