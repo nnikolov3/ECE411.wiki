@@ -1,5 +1,15 @@
 ## 11/14 - Week 7
 
+# Upload the board by class next Thursday !!!!
+
+- Test points
+  - Test points on empty GPIO
+  - Subsystems
+  - less than 50 mA
+  - Hold the reset of the microcontroller - high Z
+- zero ohm resistors between schematic blocks
+## Do the print test
+- Any component missing??
 
 Homework for Mark:
 > 
