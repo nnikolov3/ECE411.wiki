@@ -36,10 +36,16 @@ To disucss:
 2. Where we are in the project 
 3. Do we need to order anything else
 4. Design review from another team
-5. Mechanical part of the cube
+5. The mechanical part of the cube
 6. Code, we did the FSM part, what is next
 
 
+To Do:
+- Update Weekly the individual reports
+- Update Wiki
+- Homeworks
+- Email Eric with homework
+- 
 
 ## 11/ 10 - Week 6
 
