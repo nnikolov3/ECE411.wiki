@@ -1,6 +1,36 @@
 ## Week 7:
 ## 11/14
 
+On the final 👍 
+
+#### Unified Modeling Language (UML)
+
+- Object oriented software design 
+- Six views
+
+Example: Virtual Grocer ( v - Grocer)
+
+#### At first you need a model.
+
+##### Object view
+
+#### UML: Static View
+
+**Classes:**
+- Data 
+- Methods
+
+**Class Diagram**
+
+**Use-Case View**
+
+**Statemachine View**
+**Interaction View**
+- Interaction between objects
+**Physical View**
+Fantastic starting point for any project 
+High Level Architecture
+
 
 
 ## Week 6:
