@@ -22,6 +22,8 @@ Level 1:
 
 #### LED State Diagram transitioning to Mode 1 and Mode 2
 
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/meeting_11_10/IMG_20191110_115041.jpg)
+
 ![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/meeting_11_10/led_state_diagram_1.jpg)
 
 #### LED Mode 1 State Diagram:
