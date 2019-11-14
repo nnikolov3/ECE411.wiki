@@ -38,6 +38,7 @@ To disucss:
 4. Design review from another team
 5. The mechanical part of the cube
 6. Code, we did the FSM part, what is next
+7. What kind of view are using
 
 
 To Do:
