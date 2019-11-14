@@ -1,5 +1,8 @@
 ## 11/14 - Week 7
 
+
+#### General Stuff about the board
+
 - Need to make sure we say what our board does
 - We need to be prepared for the question during our presentation
 - Do we have any pins that need to make sure we have to ground?
