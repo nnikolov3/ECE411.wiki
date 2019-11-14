@@ -38,7 +38,7 @@ To discuss:
 4. Design review from another team
 5. The mechanical part of the cube
 6. Code, we did the FSM part, what is next
-7. UML views for our project
+7. UML views for our project, we need that to be added to our project ( very important)
 
 
 To Do:
