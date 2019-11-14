@@ -42,7 +42,7 @@ To disucss:
 
 To Do:
 
-- Update Weekly the individual reports
+- Update Weekly Progress reports - we are falling behind
 - Update Wiki
 - Homeworks
 - Email Eric with homework
