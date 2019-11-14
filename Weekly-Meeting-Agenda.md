@@ -31,14 +31,14 @@ Need to be updated
 
 >
 ---
-To disucss:
+To discuss:
 1. Printing the PCB
 2. Where we are in the project 
 3. Do we need to order anything else
 4. Design review from another team
 5. The mechanical part of the cube
 6. Code, we did the FSM part, what is next
-7. What kind of view are using
+7. UML views for our project
 
 
 To Do:
