@@ -41,11 +41,12 @@ To disucss:
 
 
 To Do:
+
 - Update Weekly the individual reports
 - Update Wiki
 - Homeworks
 - Email Eric with homework
-- 
+
 
 ## 11/ 10 - Week 6
 
