@@ -1,3 +1,12 @@
+## 11/19
+
+- Print charge stand, fit prototype cube
+- Update charging form to wireless power transfer
+
+## 11/17
+
+- Fit physical components to PCB diagram
+
 ## 11/10
 
 Discussed during the meeting:
