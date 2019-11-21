@@ -1,11 +1,42 @@
+
+
+
+
+
+
 ## 11/19
 
-- Print charge stand, fit prototype cube
+**Print charge stand and fit prototype cube**
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/20191119_073540.jpg)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/20191119_073626.jpg)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Layout%20and%20Schematics/charge%20stand%20bottom%20view.png)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Layout%20and%20Schematics/charge%20stand%20top%20view.png)
+
 - Update charging form to wireless power transfer
 
 ## 11/17
 
 - Fit physical components to PCB diagram
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/Image%20from%20iOS.jpg)
+
+**Board**
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Layout%20and%20Schematics/Schematics/ECE_411_project_3d_back.jpg)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Layout%20and%20Schematics/Schematics/ECE_411_project_3d_front.jpg)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Layout%20and%20Schematics/Schematics/ECE_411_project_B.png)
+
+Meeting Notes:
+- Artem gave update on software (noise and debounce) desoldered booster/regulator boards, laid out physical components on PCB diagram to verify spacing and develop process algorithm for construction,
+- Ignacio has PCB test plan in his head, Andrews homework is taken care of (just be available to support Ignacio with any questions that come up), 
+- Faust homework is 5 parts and will be broken up alphabetically by last name and we will all contribute to the 5th part.  
+- Homework order: Lance does Draw a UML physical view of entire system, Artem writes a UML class diagram, Ignacio writes a UML case description, Niko writes a UML activity or interaction view, we all contribute to writing the specification for the HTTP GET.
 
 ## 11/10
 
