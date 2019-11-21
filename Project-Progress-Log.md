@@ -1,6 +1,20 @@
+
+
+
+
+
+
 ## 11/19
 
-- Print charge stand, fit prototype cube
+**Print charge stand and fit prototype cube**
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/20191119_073540.jpg)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/20191119_073626.jpg)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Layout%20and%20Schematics/charge%20stand%20bottom%20view.png)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Layout%20and%20Schematics/charge%20stand%20top%20view.png)
 - Update charging form to wireless power transfer
 
 ## 11/17
