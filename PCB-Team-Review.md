@@ -13,7 +13,7 @@ Based on our test with a breadboard and by looking at the I2C layout on the stan
 ###  Why is there a DRC error on charge board layout?
 We are using a charge daughter board for our battery, we are connecting the charge board through pins on our main PCB.  This results in “courtyard” overlaps. After testing the pins on the layout, the “courtyard” overlaps do not result in any real problem. 
 
-###  What’s the batteryOUT value?
+###  What’s the battery OUT value?
 There was apparently some confusion about our BatteryOUT value on the schematics.  It’s meant to be a voltage value, it is not entirely clear. We solved this by adding descriptive text on the PCB.
 
 ###  Do we have a spot for programming?
