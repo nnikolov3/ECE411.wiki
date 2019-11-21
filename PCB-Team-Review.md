@@ -1,7 +1,7 @@
 ## Design Review Notes
 
-### Our Team Number: 1
-### Reviewing Team Number: 13
+**Our Team Number: 1**
+**Reviewing Team Number: 13**
 
 ###  Bypass capacitors for some of the unused pins on the ATMEGA 328p?
 We built the ATMega on a breadboard and tested it using air wires.  We did not run into any issues at that point. We also followed the standard 328p layout, which did not include the bypass capacitors. 
