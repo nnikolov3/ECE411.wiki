@@ -1,10 +1,10 @@
---------------------------------
-## Project Week 6:
+# Project Week 7:
 
 ### Ignacio Mejia-Rodriguez:
 ------------------------
 **This Week**:
-
+* Finished schematic and layout
+* Ordered from OSH Park
 **Next Week**:
 
 **Issues** :
@@ -14,10 +14,116 @@ None
 ### Lance Kailiuli:
 
 **This Week**:
-Build prototype cube with BOM to validate.
+* Contacted Andrew
+* Reviewed order for OSH
 
 **Next Week**:
-Possibly start to solder components onto PCB's
+
+**Issues** :
+--------------------------
+### Artem Kulakevich:
+
+**This Week**:
+* Review order for OSH
+
+**Next Week**:
+
+**Issues**:
+--------------------
+### Nikolay Nikolov:
+
+**This Week**:
+
+**Next Week**:
+
+**Issues** :
+
+
+--------------------
+
+# Project Week 7:
+
+### Ignacio Mejia-Rodriguez:
+------------------------
+**This Week**:
+* Added 0 ohm jumpers and no place (NP) resistors to isolate the regulators and allow us to jump directly from battery to devices if the regulators fail.
+*  Added jumpers so that we can isolate the LEDs from power and data. This means that we can test them with the Arduino board to make sure that they work.
+* Added test points to pins (PC0-PC3 and PD3).
+**Next Week**:
+* Testing
+**Issues** :
+None
+
+---------------------
+### Lance Kailiuli:
+
+**This Week**:
+* Built a 3D prototype for the charging station
+* Reviewed Layout and Schematic
+* Help Ignacio with OSH Park Order
+
+**Next Week**:
+* Prototyping and Testing
+
+**Issues** :
+--------------------------
+### Artem Kulakevich:
+
+**This Week**:
+* Gave update on software (noise and debounce)
+* Desoldered booster/regulator boards
+* Laid out physical components on PCB diagram to verify spacing and develop process algorithm for construction
+
+**Next Week**:
+* Help Ignacio with OSH Park Order
+**Issues**:
+--------------------
+### Nikolay Nikolov:
+
+**This Week**:
+* Mostly Wiki updates - I am lucky to be with a such a group of motivated and smart people
+
+**Next Week**:
+* Assist the team with reviewing, and updating for PCB
+
+**Issues** :
+Homework for ECE 485
+
+--------------------------------
+## Project Week 6:
+
+### Ignacio Mejia-Rodriguez:
+------------------------
+**This Week**:
+* Fit components on a print
+* FPrints back and front
+* FSilks and Masks
+* Gerber File
+* Reviewed Fit components on a print
+* Reviewed FPrints back and front
+* Reviewed FSilks and Masks
+* Reviewed Gerber File
+* Reviewed BOM
+
+**Next Week**:
+* Order PCB from OSH
+* Review PCB with Artem
+* Testpoints
+* Fit components
+**Issues** :
+none
+---------------------
+### Lance Kailiuli:
+
+**This Week**:
+* Build prototype cube with BOM to validate.
+* Reviewed Fit components on a print
+* Reviewed FPrints back and front
+* Reviewed FSilks and Masks
+* Reviewed Gerber File
+* Reviewed BOM
+**Next Week**:
+* Possibly start to solder components onto PCB's
 
 **Issues** :
 built first prototype wrong (will not be a perfect cube).  Dims still accommodate design with little to no effect.
@@ -26,14 +132,17 @@ built first prototype wrong (will not be a perfect cube).  Dims still accommodat
 ### Artem Kulakevich:
 
 **This Week**:
-
-
+* Reviewed Fit components on a print
+* Reviewed FPrints back and front
+* Reviewed FSilks and Masks
+* Reviewed Gerber File
+* Reviewed BOM
+* Wrote the FSM for LED
+* Process algorithm for construction
 **Next Week**:
-
-
-
+* Adjust the input from Gyroscope from LEDs
 **Issues** :
-
+None
 
 ---------------------
 ### Nikolay Nikolov:
@@ -41,30 +150,33 @@ built first prototype wrong (will not be a perfect cube).  Dims still accommodat
 Notes:
 
 **This Week**:
-
-
-
+* Updated wiki
+* Built a 3D prototype for charging station
+* Discussed FSM with Artem
+* Reviewed Fit components on a print
+* Reviewed FPrints back and front
+* Reviewed FSilks and Masks
+* Reviewed Gerber File
+* Reviewed BOM
 **Next Week**:
-
-
+* Assist the team with reviewing, and updating for PCB
 **Issues** :
 
 --------------------------------
 ## Project Week 5:
-
 
 ### Ignacio Mejia-Rodriguez:
 ------------------------
 **Last Week**:
 - Reviewed and made final edits on the schematic.
 - Agreed on component selection with team.
-- Preliminary PCB layout in progress. 
+- Preliminary PCB layout in progress.
 - Finished and submitted Decision Making homework (FAUST).
 - Finished and submitted preliminary schematic and pictures of prototype (GREENBERG).
 
 
 **Next Week**:
-- Finalize PCB layout. 
+- Finalize PCB layout.
 - Review layout with team.
 
 **Issues** :
@@ -89,16 +201,22 @@ None
 ---------------------------
 ### Artem Kulakevich:
 
-**Last Week**:
-
+**This Week**:
+* Developed the Ghantt Chart
+* Scheduled tasks
+* Presented tasks and coordinated the teams
+* Performed load leveling and task balancing
+* Desoldered components
+* Worked with Ignacio on PCB and schematic
+* Worked with Ignacio for test points
 
 **Next Week**:
-
-
+* Assist Ignacio on PCB
+* Work on Transition Diagram for FSM
+* Update current script for LED
 
 **Issues** :
-
-
+Midterms
 ---------------------
 ### Nikolay Nikolov:
 
@@ -116,7 +234,7 @@ Notes:
 - Worked more on the code
 
 **Issues** :
-
+Midterms
 --------------------------------
 ## Project Week 4:
 
@@ -217,7 +335,7 @@ Not done much work on the LED, the PDS took more time than I thought
 - Purchased (3) 18650 Li-ion Batteries
 - Purchased (4) MT3608 voltage regulators
 - Purchase (4) battery holders
-- Review Wiki 
+- Review Wiki
 - Update HW
 
 **Next Week**:
@@ -250,7 +368,7 @@ Start hooking up everything together.
 
 - Reviewed Datasheet for Microcontroller
 - Updated Wiki
-- Set tasks 
+- Set tasks
 - Organized meeting agenda
 
 **Next Week**:
@@ -258,11 +376,10 @@ Start hooking up everything together.
 - Update Product Design Specification
 - Update Project Proposal
 - Update Budget in Wiki
-- Write a high-level algorithm 
-- Meeting agenda 
+- Write a high-level algorithm
+- Meeting agenda
 - Update tasks and project schedule
 
 **Issues** :
 
 - None
-
