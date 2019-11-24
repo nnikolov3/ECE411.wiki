@@ -1,5 +1,6 @@
 ## 11/24 - Week 8
 
+- Final Stretch we got this!
 - Boards from OSH
 - Homework
 - Update weekly status report
