@@ -2,6 +2,7 @@
 
 - Boards from OSH
 - Homework
+- Update weekly status report
 - Time to test and assemble
 - What mechanical parts need to be purchased
 - Plan how much time we will need to get everything ready
