@@ -1,3 +1,11 @@
+## 11/24 - Week 8
+
+- Boards from OSH
+- Homework
+- Time to test and assemble
+- What mechanical parts need to be purchased
+- Plan how much time we will need to get everything ready
+
 ## 11/14 - Week 7
 
 
