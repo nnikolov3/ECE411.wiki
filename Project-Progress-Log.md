@@ -1,8 +1,24 @@
 
+## 11/21
+
+- Lance created a prototype for the charging part of the charging doc
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/cube_doc_charging_station/20191121_145031.jpg)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/cube_doc_charging_station/20191121_145051.jpg)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/cube_doc_charging_station/20191121_145219.jpg)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/cube_doc_charging_station/20191121_145727.jpg)
 
 
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/cube_doc_charging_station/20191121_145737.jpg)
 
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/cube_doc_charging_station/20191121_151313.jpg)
 
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/cube_doc_charging_station/20191121_151328.jpg)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/cube_doc_charging_station/20191121_152026.jpg)
 
 ## 11/19
 
