@@ -1,10 +1,11 @@
-# Project Week 7:
+# Project Week 8:
 
 ### Ignacio Mejia-Rodriguez:
 ------------------------
 **This Week**:
 * Finished schematic and layout
 * Ordered from OSH Park
+
 **Next Week**:
 
 **Issues** :
@@ -14,6 +15,7 @@ None
 ### Lance Kailiuli:
 
 **This Week**:
+
 * Contacted Andrew
 * Reviewed order for OSH
 
@@ -33,11 +35,15 @@ None
 ### Nikolay Nikolov:
 
 **This Week**:
+- Wiki Updates
+- Homework 
 
 **Next Week**:
 
-**Issues** :
+- Need to help the team to assemble and get ready
 
+**Issues** :
+- Mostly tons of homework
 
 --------------------
 
