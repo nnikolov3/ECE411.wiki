@@ -1,4 +1,8 @@
+## 11/28
 
+#### Ignacio pick up the PCBs!!!
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Orders%20and%20BOM/Image%20from%20iOS.jpg)
 ## 11/21
 
 - Lance created a prototype for the charging part of the charging doc
