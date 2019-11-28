@@ -1,3 +1,54 @@
+# Project Week 9:
+
+### Ignacio Mejia-Rodriguez:
+------------------------
+**This Week**:
+* 
+* 
+
+**Next Week**:
+* Presentation ready
+* Demo ready
+
+**Issues** :
+
+None
+
+---------------------
+### Lance Kailiuli:
+
+**This Week**:
+
+**Next Week**:
+* Presentation ready
+* Demo ready
+**Issues** :
+--------------------------
+### Artem Kulakevich:
+
+**This Week**:
+
+
+**Next Week**:
+
+* Presentation ready
+* Demo ready
+
+**Issues**:
+--------------------
+### Nikolay Nikolov:
+
+**This Week**:
+- Wiki Updates
+
+**Next Week**:
+
+* Presentation ready
+* Demo ready
+
+**Issues** :
+- Mostly tons of homework
+
 # Project Week 8:
 
 ### Ignacio Mejia-Rodriguez:
@@ -7,8 +58,10 @@
 * Ordered from OSH Park
 
 **Next Week**:
-
+* Pick PCBs
+* Assemble and test
 **Issues** :
+
 None
 
 ---------------------
@@ -20,16 +73,22 @@ None
 * Reviewed order for OSH
 
 **Next Week**:
-
+* Build mechanical parts
+* Review and get extra acrylic pieces
 **Issues** :
 --------------------------
 ### Artem Kulakevich:
 
 **This Week**:
-* Review order for OSH
+* Reviewed order for OSH
+* Improved LED script, it is smoother
 
 **Next Week**:
-
+* Solder components on PCS
+* Test and debug code
+* Improve the LED code
+* Test test test
+* Build Build Build
 **Issues**:
 --------------------
 ### Nikolay Nikolov:
@@ -39,8 +98,8 @@ None
 - Homework 
 
 **Next Week**:
-
-- Need to help the team to assemble and get ready
+* Need to help the team to assemble and get ready
+* Mechanical part with Lance
 
 **Issues** :
 - Mostly tons of homework
