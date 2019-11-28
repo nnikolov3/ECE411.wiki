@@ -3,10 +3,12 @@
 ### Ignacio Mejia-Rodriguez:
 ------------------------
 **This Week**:
+
 * 
 * 
 
 **Next Week**:
+
 * Presentation ready
 * Demo ready
 
@@ -20,8 +22,10 @@ None
 **This Week**:
 
 **Next Week**:
+
 * Presentation ready
 * Demo ready
+
 **Issues** :
 --------------------------
 ### Artem Kulakevich:
@@ -35,6 +39,7 @@ None
 * Demo ready
 
 **Issues**:
+
 --------------------
 ### Nikolay Nikolov:
 
