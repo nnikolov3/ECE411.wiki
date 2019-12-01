@@ -1,3 +1,7 @@
+## 11/29
+
+The components have been soldered on the PCB using unit testing and integration testing
+
 ## 11/28
 
 #### Ignacio picks up the PCBs!!!
