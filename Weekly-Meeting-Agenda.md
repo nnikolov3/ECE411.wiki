@@ -3,7 +3,7 @@
 #### Build Build Build!!!!!
 #### Test Test Test !!!
 
-- No more homework
+- Homework7
 - Artem - code
 - Niko and Lance - lets get everything mechanical ready
 - Presentation - lets start adding little stuff there
