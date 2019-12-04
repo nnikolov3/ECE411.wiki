@@ -1,8 +1,27 @@
+## 12/02
+
+#### Lance added the charging board and tested if charging works and illumination meets the specs
+
+![Testing Illumination](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/testing_illumination/test_luminocity.jpg)
+
+![testing brightness](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/testing_illumination/test_brightness.jpg)
+
+![testing charging](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/testing_illumination/test_charging.jpg)
+
+![Charging](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/testing_illumination/test_chargind_station.jpg)
+
+![Testing Charging Station](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/testing_illumination/testing_charging_station.jpg)
+
+
 ## 12/01
 
 #### Testing, debugging and demo the prototype
 
 [![](http://img.youtube.com/vi/yezlJfn4cEg/0.jpg)](http://www.youtube.com/watch?v=yezlJfn4cEg "")
+
+##### Testing if the board fits in the cube
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/testing_illumination/PCB_in_cube.jpg)
 
 ## 11/29
 
