@@ -1,3 +1,9 @@
+## 12/01
+
+#### Testing, debugging and demo the prototype
+
+[![](http://img.youtube.com/vi/yezlJfn4cEg/0.jpg)](http://www.youtube.com/watch?v=yezlJfn4cEg "")
+
 ## 11/29
 
 The components have been soldered on the PCB using unit testing and integration testing
