@@ -1,8 +1,47 @@
+## 12/01
+
+#### Testing, debugging and demo the prototype
+
+[![](http://img.youtube.com/vi/yezlJfn4cEg/0.jpg)](http://www.youtube.com/watch?v=yezlJfn4cEg "")
+
+## 11/29
+
+The components have been soldered on the PCB using unit testing and integration testing
+
+## 11/28
+
+#### Ignacio picks up the PCBs!!!
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Orders%20and%20BOM/Image%20from%20iOS.jpg)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Orders%20and%20BOM/PCB_arrived1.jpg)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Orders%20and%20BOM/PCB_arrived2.jpg)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Orders%20and%20BOM/PCB_arrived3.jpg)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Orders%20and%20BOM/PCB_arrived4.jpg)
+
+## 11/21
+
+- Lance created a prototype for the charging part of the charging doc
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/cube_doc_charging_station/20191121_145031.jpg)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/cube_doc_charging_station/20191121_145051.jpg)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/cube_doc_charging_station/20191121_145219.jpg)
+
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/cube_doc_charging_station/20191121_145727.jpg)
 
 
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/cube_doc_charging_station/20191121_145737.jpg)
 
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/cube_doc_charging_station/20191121_151313.jpg)
 
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/cube_doc_charging_station/20191121_151328.jpg)
 
+![](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/cube_doc_charging_station/20191121_152026.jpg)
 
 ## 11/19
 

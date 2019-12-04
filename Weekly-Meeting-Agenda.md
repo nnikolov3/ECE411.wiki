@@ -1,3 +1,24 @@
+## 11/29 - 12/1 - Week 9
+
+#### Build Build Build!!!!!
+#### Test Test Test !!!
+
+- Homework7
+- Artem - code
+- Niko and Lance - lets get everything mechanical ready
+- Presentation - lets start adding little stuff there
+- Soldering and placing and testing 
+
+## 11/24 - Week 8
+
+- Final Stretch we got this!
+- Boards from OSH
+- Homework
+- Update weekly status report
+- Time to test and assemble
+- What mechanical parts need to be purchased
+- Plan how much time we will need to get everything ready
+
 ## 11/14 - Week 7
 
 
