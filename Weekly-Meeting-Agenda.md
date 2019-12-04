@@ -1,3 +1,11 @@
+## 12/1 - 12/8 - Week 10
+
+* Creating more than one prototype
+* Prep for the demo
+* Prep for the presentation
+* Debug
+* Improve 
+
 ## 11/29 - 12/1 - Week 9
 
 #### Build Build Build!!!!!
