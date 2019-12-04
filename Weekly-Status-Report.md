@@ -1,16 +1,18 @@
-# Project Week 9:
+ Project Week 10:
 
 ### Ignacio Mejia-Rodriguez:
 ------------------------
 **This Week**:
 
-* 
-* 
+* Soldered Components
+* Unit testing each module
+* Integration testing modules
+* Debugging PCB
 
 **Next Week**:
 
-* Presentation ready
-* Demo ready
+* Presentation
+* Demo
 
 **Issues** :
 
@@ -21,10 +23,16 @@ None
 
 **This Week**:
 
+* Added Charging station
+* Tested Charging Station
+* Tested and Debugged PCB with Artem
+* Soldered the 3rd PCB
+* Tested illumination
+
 **Next Week**:
 
-* Presentation ready
-* Demo ready
+* Presentation
+* Demo
 
 **Issues** :
 --------------------------
@@ -32,11 +40,20 @@ None
 
 **This Week**:
 
+* Improved code for states
+* Tested Code using Arduino and PCB
+* Soldered with Ignacio the components on the PCB
+* Unit tested each module with oscilloscope 
+* Unit tested each module with voltmeter
+* Performed integration testing for modules using oscilloscope and voltmeter
+* I am not a good person,I am sarcastic, but I am smart. That makes it ok, right?
+* Debugged PCB using different voltage sources + battery
+* Debugged LEDs on the board
 
 **Next Week**:
 
-* Presentation ready
-* Demo ready
+* Presentation
+* Demo
 
 **Issues**:
 
@@ -44,12 +61,89 @@ None
 ### Nikolay Nikolov:
 
 **This Week**:
-- Wiki Updates
+
+* Documented testing
+* Updated repository with results, pictures and video
+* Edit video for demo
+* Participated in Unit Teststing
+* Participated in Integration testing 
+* Started presentation
 
 **Next Week**:
 
-* Presentation ready
-* Demo ready
+* Presentation
+* Demo
+
+**Issues** :
+- Mostly tons of homework
+
+# Project Week 9:
+
+### Ignacio Mejia-Rodriguez:
+------------------------
+**This Week**:
+
+* Received PCB
+* Started Soldering and Testing
+* Debugging and assemling
+
+**Next Week**:
+
+* Record working prototype 
+* Debug and get ready for demo
+
+**Issues** :
+
+None
+
+---------------------
+### Lance Kailiuli:
+
+**This Week**:
+
+* Finished the charging station added charging pins
+* Soldering PCB
+
+**Next Week**:
+
+* Integrate Cube and Charging Station
+* Debug and Solder
+
+**Issues** :
+--------------------------
+### Artem Kulakevich:
+
+**This Week**:
+
+* Made improvements in the code to add more functionality
+* Desoldered more LED
+* Soldered components on PCB with Ignacio
+* Unit tested and Module tested with voltmeter and use cases
+
+
+**Next Week**:
+
+* Finish soldering and assembling
+* Improve code
+* Debugging 
+
+**Issues**:
+
+--------------------
+### Nikolay Nikolov:
+
+**This Week**:
+
+- Documented progress in the Wiki
+- Assisted team with soldering and unit testing
+- Assisted team with module and integration testing 
+
+**Next Week**:
+
+* Assist the team with debugging, soldering, and testing
+* Start Presentation
+* Clarify objectives for homework
+* Create meeting agenda
 
 **Issues** :
 - Mostly tons of homework
