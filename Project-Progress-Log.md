@@ -1,3 +1,10 @@
+## 12/05 
+
+#### Lance has assembled the complete cube prototype and added screws on the top so the team can access the PCB if needed
+
+![complete prototype](https://github.com/nnikolov3/ECE411/blob/master/Pictures_and_Videos/complete_prototype/LED_Cube_complete_prototype.jpg)
+
+
 ## 12/02
 
 #### Lance added the charging board and tested if charging works and illumination meets the specs
