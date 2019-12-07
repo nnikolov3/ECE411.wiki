@@ -1,4 +1,4 @@
-Test plan
+Please follow the link:
 
-[[test_plan/ECE_411_Homework 7_TEAM1.pdf]]
+[Link to Test_Plan](https://github.com/nnikolov3/ECE411/blob/master/test_plan/TEAM1_test_plan.pdf)
 
