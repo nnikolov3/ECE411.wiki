@@ -1,3 +1,12 @@
+12/11 Finals Week
+
+* Final discussion before the demo
+* Testing and assembling the 2nd Cube prototype
+* hook up to the projector in FAB 155
+* finish up the presentation slides
+* Postmortem
+
+
 ## 12/1 - 12/8 - Week 10
 
 * Creating more than one prototype
