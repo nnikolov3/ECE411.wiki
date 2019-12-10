@@ -1,3 +1,12 @@
+
+## 12/10
+
+Artem updated the code for the second cube making the transitions smoother and adding another mode
+
+## 12/08
+
+Niko and Lance build the charging station and the physical shell for the second prototype for the cube
+
 ## 12/05 
 
 #### Lance has assembled the complete cube prototype and added screws on the top so the team can access the PCB if needed
